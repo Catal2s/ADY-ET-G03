@@ -1,0 +1,16 @@
+﻿contenido_id,titulo,tipo_candidato,tecnica,genero,pais,region,idioma,minutos,costo_central,costo_min,costo_max,audiencia,valor_cultural,viabilidad,score_base,participacion_audiencia_pct
+CORTO_SIM_00111,Tiempo prestado de los días - proyecto 111,Corto nuevo,Animación,Drama,Perú,América Latina,Español,3.0,20785,15588,29098,298556,95,65,87.8265742874976,9.787697614577361
+CORTO_SIM_00099,Bajo el agua de los días - proyecto 099,Corto nuevo,Animación,Comedia,Brasil,América Latina,Portugués,5.0,44853,33639,62794,302521,78,81,84.04544006200294,9.917684019277983
+CORTO_SIM_00079,La canción de la bahía - proyecto 079,Corto nuevo,Animación,Aventura,Colombia,América Latina,Español,4.0,39057,29292,54679,290378,93,57,83.30246584095666,9.519594507984246
+CORTO_SIM_00249,Bajo el agua de lo invisible - proyecto 249,Corto nuevo,Acción real,Misterio,España,Europa,Español,7.0,33209,24906,46492,256046,87,73,79.81947867476889,8.394072882213303
+CORTO_SIM_00192,El horizonte del futuro - proyecto 192,Corto nuevo,Animación,Ciencia ficción,Japón,Asia-Pacífico,Japonés,3.0,44316,33237,62042,234951,81,93,79.38394250379575,7.702505869058285
+CORTO_SIM_00104,El regreso de los días - proyecto 104,Corto nuevo,Acción real,Aventura,Estados Unidos,Norteamérica,Inglés,4.0,45806,34354,64128,253718,87,31,67.41670611303903,8.317752995670288
+CORTO_SIM_00064,Los colores de la bahía - proyecto 064,Corto nuevo,Animación,Documental,Portugal,Europa,Portugués,10.0,48216,36162,67502,216251,77,55,63.67778527927424,7.089455234026342
+CORTO_SIM_00432,El horizonte de sal - proyecto 432,Corto nuevo,Animación,Documental,India,Asia-Pacífico,Hindi,4.0,53481,40110,74873,276991,50,69,62.1996288619427,9.080722376905499
+CORTO_SIM_00303,El viaje entre montañas - proyecto 303,Corto nuevo,Animación,Ciencia ficción,Japón,Asia-Pacífico,Japonés,4.0,46206,34654,64688,269166,75,26,61.87919139753835,8.824191830428227
+SER_127473,The Island of Siliang,Título del catálogo,Animación,Animación,China,Asia-Pacífico,Chino,40.0,1947930,1460947,2727102,223529,75,32,57.05953547577167,7.328053229842518
+CORTO_SIM_00387,La ventana sin palabras - proyecto 387,Corto nuevo,Acción real,Fantasía,Reino Unido,Europa,Inglés,4.0,39733,29799,55626,66337,91,81,57.02161620339584,2.174756148455293
+CORTO_SIM_00179,La corriente en movimiento - proyecto 179,Corto nuevo,Animación,Drama,Estados Unidos,Norteamérica,Inglés,4.0,19564,14673,27389,58264,78,93,52.4702162395253,1.910095304786155
+CORTO_SIM_00132,El horizonte sin nombre - proyecto 132,Corto nuevo,Animación,Familia,Canadá,Norteamérica,Inglés,5.0,28716,21537,40202,185641,58,37,44.116267692445454,6.085953633046249
+CORTO_SIM_00142,Los mapas sin nombre - proyecto 142,Corto nuevo,Acción real,Familia,Francia,Europa,Francés,5.0,23078,17308,32309,104262,43,41,25.702191759075966,3.4180687331390582
+CORTO_SIM_00197,El vuelo del futuro - proyecto 197,Corto nuevo,Acción real,Misterio,Perú,América Latina,Español,3.0,25733,19299,36026,13708,42,60,17.651297671052326,0.4493956205891908

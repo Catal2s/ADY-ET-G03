@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Entornos / herramientas
+.anaconda/
+anaconda_projects/
+.streamlit/secrets.toml
+
+# Originales duplicados (los datos curados viven en data/)
+BASE_COMUN/
+G03_ANIMACION_CORTOMETRAJES/
+__MACOSX/
+/GUIA_EFT_ESTUDIANTES.pdf
+
+# Previsualizaciones y archivos temporales
+reports/preview/
+reports/qa_ppt.ps1
+*.tmp
+*.log
+*.zip

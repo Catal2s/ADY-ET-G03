@@ -1,0 +1,881 @@
+﻿contenido_id,linea,minutos_PLAN,costo_desarrollo_SIM_usd,audiencia_proyectada_12m_SIM,indice_valor_cultural_SIM,indice_viabilidad_SIM,costo_min_SIM_usd,costo_max_SIM_usd,naturaleza
+CORTO_SIM_00001,Corto no animado,12.0,196672,298110,53,24,147504,275340,Proyecto corto inventado
+CORTO_SIM_00002,Corto no animado,28.0,195834,21861,39,87,146875,274167,Proyecto corto inventado
+CORTO_SIM_00003,Corto animado,16.0,243113,161637,53,55,182334,340358,Proyecto corto inventado
+CORTO_SIM_00004,Corto no animado,33.0,314598,177466,50,80,235948,440437,Proyecto corto inventado
+CORTO_SIM_00005,Corto animado,8.0,68354,98126,77,29,51265,95695,Proyecto corto inventado
+CORTO_SIM_00006,Corto animado,40.0,260429,169089,44,23,195321,364600,Proyecto corto inventado
+CORTO_SIM_00007,Corto animado,14.0,137049,129810,85,48,102786,191868,Proyecto corto inventado
+CORTO_SIM_00008,Corto animado,20.0,136165,25750,77,81,102123,190631,Proyecto corto inventado
+CORTO_SIM_00009,Corto animado,28.0,260785,161768,58,46,195588,365099,Proyecto corto inventado
+CORTO_SIM_00010,Corto animado,16.0,100684,27898,76,38,75513,140957,Proyecto corto inventado
+CORTO_SIM_00011,Corto no animado,24.0,324716,158649,40,97,243537,454602,Proyecto corto inventado
+CORTO_SIM_00012,Corto no animado,4.0,42519,133734,76,53,31889,59526,Proyecto corto inventado
+CORTO_SIM_00013,Corto no animado,30.0,407458,106907,72,55,305593,570441,Proyecto corto inventado
+CORTO_SIM_00014,Corto animado,31.0,287090,171859,73,69,215317,401926,Proyecto corto inventado
+CORTO_SIM_00015,Corto animado,5.0,75440,172322,86,62,56580,105616,Proyecto corto inventado
+CORTO_SIM_00016,Corto animado,4.0,63219,19924,53,65,47414,88506,Proyecto corto inventado
+CORTO_SIM_00017,Corto animado,3.0,45858,68593,81,40,34393,64201,Proyecto corto inventado
+CORTO_SIM_00018,Corto animado,30.0,214177,278639,67,32,160632,299847,Proyecto corto inventado
+CORTO_SIM_00019,Corto no animado,24.0,259757,66692,61,75,194817,363659,Proyecto corto inventado
+CORTO_SIM_00020,Corto animado,19.0,256513,219098,38,15,192384,359118,Proyecto corto inventado
+CORTO_SIM_00021,Corto animado,31.0,411734,25997,43,58,308800,576427,Proyecto corto inventado
+CORTO_SIM_00022,Corto animado,26.0,185636,119356,71,86,139227,259890,Proyecto corto inventado
+CORTO_SIM_00023,Corto no animado,32.0,219134,243206,66,75,164350,306787,Proyecto corto inventado
+CORTO_SIM_00024,Corto animado,14.0,88055,69441,84,71,66041,123276,Proyecto corto inventado
+CORTO_SIM_00025,Corto no animado,35.0,567944,129180,62,43,425958,795121,Proyecto corto inventado
+CORTO_SIM_00026,Corto animado,18.0,258190,251755,89,63,193642,361466,Proyecto corto inventado
+CORTO_SIM_00027,Corto animado,15.0,171845,130644,42,37,128883,240582,Proyecto corto inventado
+CORTO_SIM_00028,Corto no animado,11.0,90301,276542,52,57,67725,126421,Proyecto corto inventado
+CORTO_SIM_00029,Corto no animado,33.0,155257,94814,95,75,116442,217359,Proyecto corto inventado
+CORTO_SIM_00030,Corto no animado,26.0,229333,16151,52,65,171999,321066,Proyecto corto inventado
+CORTO_SIM_00031,Corto animado,25.0,407371,91258,72,75,305528,570319,Proyecto corto inventado
+CORTO_SIM_00032,Corto animado,21.0,171477,159434,52,34,128607,240067,Proyecto corto inventado
+CORTO_SIM_00033,Corto no animado,24.0,252663,279494,73,55,189497,353728,Proyecto corto inventado
+CORTO_SIM_00034,Corto animado,37.0,283621,261451,65,42,212715,397069,Proyecto corto inventado
+CORTO_SIM_00035,Corto animado,39.0,407970,15026,92,62,305977,571158,Proyecto corto inventado
+CORTO_SIM_00036,Corto animado,24.0,178346,36311,48,79,133759,249684,Proyecto corto inventado
+CORTO_SIM_00037,Corto no animado,10.0,130348,214495,66,94,97761,182487,Proyecto corto inventado
+CORTO_SIM_00038,Corto no animado,19.0,178436,290239,74,94,133827,249810,Proyecto corto inventado
+CORTO_SIM_00039,Corto animado,19.0,120708,127158,84,29,90531,168991,Proyecto corto inventado
+CORTO_SIM_00040,Corto no animado,19.0,312684,70259,78,30,234513,437757,Proyecto corto inventado
+CORTO_SIM_00041,Corto animado,9.0,128524,263534,40,12,96393,179933,Proyecto corto inventado
+CORTO_SIM_00042,Corto animado,20.0,91244,221171,53,94,68433,127741,Proyecto corto inventado
+CORTO_SIM_00043,Corto animado,37.0,418938,110328,93,33,314203,586513,Proyecto corto inventado
+CORTO_SIM_00044,Corto animado,39.0,416952,230951,43,41,312714,583732,Proyecto corto inventado
+CORTO_SIM_00045,Corto animado,23.0,144059,211760,86,86,108044,201682,Proyecto corto inventado
+CORTO_SIM_00046,Corto animado,11.0,129959,41123,85,41,97469,181942,Proyecto corto inventado
+CORTO_SIM_00047,Corto no animado,16.0,107953,257763,82,87,80964,151134,Proyecto corto inventado
+CORTO_SIM_00048,Corto animado,38.0,302480,192721,80,86,226860,423472,Proyecto corto inventado
+CORTO_SIM_00049,Corto animado,14.0,198581,258161,47,59,148935,278013,Proyecto corto inventado
+CORTO_SIM_00050,Corto animado,8.0,55901,286907,40,41,41925,78261,Proyecto corto inventado
+CORTO_SIM_00051,Corto animado,9.0,98549,31337,74,76,73911,137968,Proyecto corto inventado
+CORTO_SIM_00052,Corto animado,38.0,378704,11754,42,90,284028,530185,Proyecto corto inventado
+CORTO_SIM_00053,Corto animado,4.0,45184,57851,66,75,33888,63257,Proyecto corto inventado
+CORTO_SIM_00054,Corto animado,39.0,214296,64847,63,79,160722,300014,Proyecto corto inventado
+CORTO_SIM_00055,Corto animado,20.0,295212,26279,55,70,221409,413296,Proyecto corto inventado
+CORTO_SIM_00056,Corto animado,15.0,168480,304746,63,88,126360,235871,Proyecto corto inventado
+CORTO_SIM_00057,Corto no animado,19.0,192356,203777,56,23,144267,269298,Proyecto corto inventado
+CORTO_SIM_00058,Corto no animado,18.0,187463,256974,51,14,140597,262448,Proyecto corto inventado
+CORTO_SIM_00059,Corto animado,20.0,206645,109672,85,50,154983,289303,Proyecto corto inventado
+CORTO_SIM_00060,Corto animado,30.0,201481,309351,80,68,151110,282073,Proyecto corto inventado
+CORTO_SIM_00061,Corto animado,38.0,434259,228278,48,41,325694,607962,Proyecto corto inventado
+CORTO_SIM_00062,Corto animado,8.0,129046,81154,48,97,96784,180664,Proyecto corto inventado
+CORTO_SIM_00063,Corto animado,7.0,78989,103976,71,97,59241,110584,Proyecto corto inventado
+CORTO_SIM_00064,Corto animado,10.0,48216,216251,77,55,36162,67502,Proyecto corto inventado
+CORTO_SIM_00065,Corto no animado,35.0,383215,287067,90,13,287411,536501,Proyecto corto inventado
+CORTO_SIM_00066,Corto animado,4.0,61988,277817,92,57,46491,86783,Proyecto corto inventado
+CORTO_SIM_00067,Corto animado,25.0,203312,34102,60,18,152484,284636,Proyecto corto inventado
+CORTO_SIM_00068,Corto animado,20.0,90613,130980,69,31,67959,126858,Proyecto corto inventado
+CORTO_SIM_00069,Corto animado,33.0,399646,147593,59,42,299734,559504,Proyecto corto inventado
+CORTO_SIM_00070,Corto animado,37.0,290715,82511,40,71,218036,407001,Proyecto corto inventado
+CORTO_SIM_00071,Corto animado,17.0,243769,279601,92,54,182826,341276,Proyecto corto inventado
+CORTO_SIM_00072,Corto animado,4.0,44039,168253,82,73,33029,61654,Proyecto corto inventado
+CORTO_SIM_00073,Corto no animado,12.0,121861,307472,44,33,91395,170605,Proyecto corto inventado
+CORTO_SIM_00074,Corto animado,10.0,107346,194603,62,37,80509,150284,Proyecto corto inventado
+CORTO_SIM_00075,Corto animado,9.0,47718,223256,71,73,35788,66805,Proyecto corto inventado
+CORTO_SIM_00076,Corto animado,8.0,120888,139820,75,62,90666,169243,Proyecto corto inventado
+CORTO_SIM_00077,Corto no animado,17.0,217904,116395,52,56,163428,305065,Proyecto corto inventado
+CORTO_SIM_00078,Corto animado,11.0,102932,268345,57,67,77199,144104,Proyecto corto inventado
+CORTO_SIM_00079,Corto animado,4.0,39057,290378,93,57,29292,54679,Proyecto corto inventado
+CORTO_SIM_00080,Corto animado,33.0,400246,252325,56,64,300184,560344,Proyecto corto inventado
+CORTO_SIM_00081,Corto no animado,7.0,91095,59852,65,42,68321,127532,Proyecto corto inventado
+CORTO_SIM_00082,Corto no animado,7.0,42169,142200,67,68,31626,59036,Proyecto corto inventado
+CORTO_SIM_00083,Corto animado,6.0,56449,30389,79,82,42336,79028,Proyecto corto inventado
+CORTO_SIM_00084,Corto no animado,39.0,519431,196332,89,28,389573,727203,Proyecto corto inventado
+CORTO_SIM_00085,Corto animado,38.0,423579,239035,45,58,317684,593010,Proyecto corto inventado
+CORTO_SIM_00086,Corto no animado,19.0,120751,169444,47,27,90563,169051,Proyecto corto inventado
+CORTO_SIM_00087,Corto animado,23.0,264503,113924,86,65,198377,370304,Proyecto corto inventado
+CORTO_SIM_00088,Corto no animado,40.0,274752,68528,63,22,206064,384652,Proyecto corto inventado
+CORTO_SIM_00089,Corto animado,40.0,608954,118261,81,14,456715,852535,Proyecto corto inventado
+CORTO_SIM_00090,Corto animado,20.0,135332,90706,93,16,101499,189464,Proyecto corto inventado
+CORTO_SIM_00091,Corto animado,24.0,159960,210837,38,70,119970,223944,Proyecto corto inventado
+CORTO_SIM_00092,Corto no animado,29.0,461165,254604,54,63,345873,645631,Proyecto corto inventado
+CORTO_SIM_00093,Corto no animado,22.0,113606,142603,75,76,85204,159048,Proyecto corto inventado
+CORTO_SIM_00094,Corto no animado,22.0,340146,220281,56,66,255109,476204,Proyecto corto inventado
+CORTO_SIM_00095,Corto no animado,8.0,128018,97759,75,90,96013,179225,Proyecto corto inventado
+CORTO_SIM_00096,Corto animado,38.0,454504,263548,91,69,340878,636305,Proyecto corto inventado
+CORTO_SIM_00097,Corto no animado,14.0,83461,218999,50,88,62595,116845,Proyecto corto inventado
+CORTO_SIM_00098,Corto animado,20.0,285328,23398,76,47,213996,399459,Proyecto corto inventado
+CORTO_SIM_00099,Corto animado,5.0,44853,302521,78,81,33639,62794,Proyecto corto inventado
+CORTO_SIM_00100,Corto animado,10.0,96052,142333,44,28,72039,134472,Proyecto corto inventado
+CORTO_SIM_00101,Corto no animado,27.0,337000,172821,73,15,252750,471799,Proyecto corto inventado
+CORTO_SIM_00102,Corto animado,37.0,519521,83746,47,22,389640,727329,Proyecto corto inventado
+CORTO_SIM_00103,Corto animado,4.0,64455,174124,61,90,48341,90237,Proyecto corto inventado
+CORTO_SIM_00104,Corto no animado,4.0,45806,253718,87,31,34354,64128,Proyecto corto inventado
+CORTO_SIM_00105,Corto animado,35.0,577301,6383,60,37,432975,808221,Proyecto corto inventado
+CORTO_SIM_00106,Corto animado,27.0,321697,258982,46,10,241272,450375,Proyecto corto inventado
+CORTO_SIM_00107,Corto no animado,37.0,490628,241163,65,38,367971,686879,Proyecto corto inventado
+CORTO_SIM_00108,Corto animado,6.0,69520,135656,94,14,52140,97328,Proyecto corto inventado
+CORTO_SIM_00109,Corto animado,10.0,63580,302528,46,28,47685,89012,Proyecto corto inventado
+CORTO_SIM_00110,Corto animado,14.0,139606,100325,80,65,104704,195448,Proyecto corto inventado
+CORTO_SIM_00111,Corto animado,3.0,20785,298556,95,65,15588,29098,Proyecto corto inventado
+CORTO_SIM_00112,Corto animado,36.0,233269,100709,69,86,174951,326576,Proyecto corto inventado
+CORTO_SIM_00113,Corto no animado,30.0,350774,173202,44,57,263080,491083,Proyecto corto inventado
+CORTO_SIM_00114,Corto animado,35.0,449615,219126,82,57,337211,629461,Proyecto corto inventado
+CORTO_SIM_00115,Corto animado,32.0,328150,251171,70,75,246112,459409,Proyecto corto inventado
+CORTO_SIM_00116,Corto no animado,21.0,167530,98573,85,64,125647,234541,Proyecto corto inventado
+CORTO_SIM_00117,Corto animado,16.0,245157,98773,47,90,183867,343219,Proyecto corto inventado
+CORTO_SIM_00118,Corto animado,37.0,177375,37983,62,38,133031,248324,Proyecto corto inventado
+CORTO_SIM_00119,Corto no animado,36.0,428452,82033,89,67,321339,599832,Proyecto corto inventado
+CORTO_SIM_00120,Corto animado,34.0,324840,97230,78,29,243630,454776,Proyecto corto inventado
+CORTO_SIM_00121,Corto no animado,37.0,210672,185651,40,68,158004,294940,Proyecto corto inventado
+CORTO_SIM_00122,Corto no animado,39.0,258039,255181,44,35,193529,361254,Proyecto corto inventado
+CORTO_SIM_00123,Corto no animado,31.0,297424,8713,88,55,223068,416393,Proyecto corto inventado
+CORTO_SIM_00124,Corto no animado,25.0,380301,203775,58,97,285225,532421,Proyecto corto inventado
+CORTO_SIM_00125,Corto animado,25.0,233735,306177,69,92,175301,327229,Proyecto corto inventado
+CORTO_SIM_00126,Corto animado,16.0,168962,14533,58,46,126721,236546,Proyecto corto inventado
+CORTO_SIM_00127,Corto animado,11.0,151654,84107,39,21,113740,212315,Proyecto corto inventado
+CORTO_SIM_00128,Corto no animado,37.0,574701,206924,56,85,431025,804581,Proyecto corto inventado
+CORTO_SIM_00129,Corto animado,35.0,537511,200190,64,49,403133,752515,Proyecto corto inventado
+CORTO_SIM_00130,Corto no animado,26.0,120038,107786,67,18,90028,168053,Proyecto corto inventado
+CORTO_SIM_00131,Corto no animado,22.0,315870,318237,79,41,236902,442218,Proyecto corto inventado
+CORTO_SIM_00132,Corto animado,5.0,28716,185641,58,37,21537,40202,Proyecto corto inventado
+CORTO_SIM_00133,Corto no animado,9.0,103168,118317,53,41,77376,144435,Proyecto corto inventado
+CORTO_SIM_00134,Corto animado,30.0,253634,152683,52,75,190225,355087,Proyecto corto inventado
+CORTO_SIM_00135,Corto animado,37.0,418350,76993,40,38,313762,585690,Proyecto corto inventado
+CORTO_SIM_00136,Corto no animado,7.0,87902,19433,92,39,65926,123062,Proyecto corto inventado
+CORTO_SIM_00137,Corto animado,5.0,54973,77629,86,21,41229,76962,Proyecto corto inventado
+CORTO_SIM_00138,Corto no animado,32.0,331534,319233,87,70,248650,464147,Proyecto corto inventado
+CORTO_SIM_00139,Corto animado,15.0,200833,58510,61,60,150624,281166,Proyecto corto inventado
+CORTO_SIM_00140,Corto animado,27.0,268347,131100,53,45,201260,375685,Proyecto corto inventado
+CORTO_SIM_00141,Corto animado,37.0,433732,151633,83,63,325299,607224,Proyecto corto inventado
+CORTO_SIM_00142,Corto no animado,5.0,23078,104262,43,41,17308,32309,Proyecto corto inventado
+CORTO_SIM_00143,Corto no animado,11.0,114077,232491,93,80,85557,159707,Proyecto corto inventado
+CORTO_SIM_00144,Corto animado,20.0,110081,97741,38,18,82560,154113,Proyecto corto inventado
+CORTO_SIM_00145,Corto animado,11.0,169811,97990,40,96,127358,237735,Proyecto corto inventado
+CORTO_SIM_00146,Corto no animado,22.0,233584,104881,59,26,175188,327017,Proyecto corto inventado
+CORTO_SIM_00147,Corto no animado,22.0,109841,162960,41,79,82380,153777,Proyecto corto inventado
+CORTO_SIM_00148,Corto animado,21.0,323654,108139,46,25,242740,453115,Proyecto corto inventado
+CORTO_SIM_00149,Corto no animado,19.0,138940,192943,67,90,104205,194516,Proyecto corto inventado
+CORTO_SIM_00150,Corto no animado,30.0,206395,67213,64,19,154796,288953,Proyecto corto inventado
+CORTO_SIM_00151,Corto animado,30.0,225918,154123,68,23,169438,316285,Proyecto corto inventado
+CORTO_SIM_00152,Corto no animado,22.0,171509,261357,72,18,128631,240112,Proyecto corto inventado
+CORTO_SIM_00153,Corto no animado,26.0,311235,280316,87,35,233426,435729,Proyecto corto inventado
+CORTO_SIM_00154,Corto animado,7.0,78604,276243,72,32,58953,110045,Proyecto corto inventado
+CORTO_SIM_00155,Corto no animado,10.0,150290,315940,80,97,112717,210406,Proyecto corto inventado
+CORTO_SIM_00156,Corto animado,27.0,162949,271191,38,47,122211,228128,Proyecto corto inventado
+CORTO_SIM_00157,Corto animado,12.0,117814,65392,80,46,88360,164939,Proyecto corto inventado
+CORTO_SIM_00158,Corto no animado,22.0,329112,318695,79,67,246834,460756,Proyecto corto inventado
+CORTO_SIM_00159,Corto no animado,21.0,124236,9850,87,22,93177,173930,Proyecto corto inventado
+CORTO_SIM_00160,Corto animado,10.0,45545,172790,72,97,34158,63762,Proyecto corto inventado
+CORTO_SIM_00161,Corto animado,16.0,149533,246271,91,82,112149,209346,Proyecto corto inventado
+CORTO_SIM_00162,Corto no animado,31.0,248647,183945,89,96,186485,348105,Proyecto corto inventado
+CORTO_SIM_00163,Corto animado,21.0,125738,136869,61,14,94303,176033,Proyecto corto inventado
+CORTO_SIM_00164,Corto no animado,34.0,163816,290846,70,74,122862,229342,Proyecto corto inventado
+CORTO_SIM_00165,Corto no animado,25.0,260166,30339,76,72,195124,364232,Proyecto corto inventado
+CORTO_SIM_00166,Corto animado,39.0,425710,258876,77,91,319282,595994,Proyecto corto inventado
+CORTO_SIM_00167,Corto no animado,15.0,205498,166402,40,44,154123,287697,Proyecto corto inventado
+CORTO_SIM_00168,Corto no animado,18.0,110057,213840,52,30,82542,154079,Proyecto corto inventado
+CORTO_SIM_00169,Corto animado,24.0,265087,126796,50,76,198815,371121,Proyecto corto inventado
+CORTO_SIM_00170,Corto no animado,22.0,182501,231895,47,50,136875,255501,Proyecto corto inventado
+CORTO_SIM_00171,Corto animado,15.0,96606,198673,95,17,72454,135248,Proyecto corto inventado
+CORTO_SIM_00172,Corto no animado,29.0,421628,107469,70,74,316221,590279,Proyecto corto inventado
+CORTO_SIM_00173,Corto animado,25.0,377649,250919,66,86,283236,528708,Proyecto corto inventado
+CORTO_SIM_00174,Corto animado,40.0,369643,302777,42,12,277232,517500,Proyecto corto inventado
+CORTO_SIM_00175,Corto animado,9.0,88188,310821,81,35,66141,123463,Proyecto corto inventado
+CORTO_SIM_00176,Corto no animado,9.0,98830,262271,73,91,74122,138362,Proyecto corto inventado
+CORTO_SIM_00177,Corto animado,35.0,555884,120891,94,55,416913,778237,Proyecto corto inventado
+CORTO_SIM_00178,Corto no animado,26.0,184685,154611,55,97,138513,258558,Proyecto corto inventado
+CORTO_SIM_00179,Corto animado,4.0,19564,58264,78,93,14673,27389,Proyecto corto inventado
+CORTO_SIM_00180,Corto animado,28.0,398919,24791,84,63,299189,558486,Proyecto corto inventado
+CORTO_SIM_00181,Corto animado,25.0,218650,197756,39,81,163987,306110,Proyecto corto inventado
+CORTO_SIM_00182,Corto animado,5.0,65146,111787,42,14,48859,91204,Proyecto corto inventado
+CORTO_SIM_00183,Corto animado,20.0,127476,69617,44,10,95607,178466,Proyecto corto inventado
+CORTO_SIM_00184,Corto no animado,40.0,489105,302330,94,26,366828,684747,Proyecto corto inventado
+CORTO_SIM_00185,Corto no animado,18.0,233510,52675,56,41,175132,326914,Proyecto corto inventado
+CORTO_SIM_00186,Corto no animado,10.0,65077,74988,88,89,48807,91107,Proyecto corto inventado
+CORTO_SIM_00187,Corto animado,14.0,131890,173934,61,23,98917,184646,Proyecto corto inventado
+CORTO_SIM_00188,Corto no animado,27.0,274045,74605,78,28,205533,383663,Proyecto corto inventado
+CORTO_SIM_00189,Corto no animado,36.0,348201,107443,63,40,261150,487481,Proyecto corto inventado
+CORTO_SIM_00190,Corto animado,14.0,78673,66113,54,47,59004,110142,Proyecto corto inventado
+CORTO_SIM_00191,Corto animado,10.0,152977,210571,78,24,114732,214167,Proyecto corto inventado
+CORTO_SIM_00192,Corto animado,3.0,44316,234951,81,93,33237,62042,Proyecto corto inventado
+CORTO_SIM_00193,Corto animado,22.0,362243,146061,87,55,271682,507140,Proyecto corto inventado
+CORTO_SIM_00194,Corto no animado,14.0,78611,48487,92,56,58958,110055,Proyecto corto inventado
+CORTO_SIM_00195,Corto animado,33.0,186807,310457,51,11,140105,261529,Proyecto corto inventado
+CORTO_SIM_00196,Corto animado,21.0,171027,298608,51,22,128270,239437,Proyecto corto inventado
+CORTO_SIM_00197,Corto no animado,3.0,25733,13708,42,60,19299,36026,Proyecto corto inventado
+CORTO_SIM_00198,Corto animado,26.0,357043,264040,56,12,267782,499860,Proyecto corto inventado
+CORTO_SIM_00199,Corto no animado,40.0,197421,20078,49,49,148065,276389,Proyecto corto inventado
+CORTO_SIM_00200,Corto no animado,12.0,139224,223020,80,34,104418,194913,Proyecto corto inventado
+CORTO_SIM_00201,Corto no animado,31.0,207445,118110,75,31,155583,290423,Proyecto corto inventado
+CORTO_SIM_00202,Corto no animado,11.0,126491,148740,72,56,94868,177087,Proyecto corto inventado
+CORTO_SIM_00203,Corto animado,3.0,20794,112081,73,35,15595,29111,Proyecto corto inventado
+CORTO_SIM_00204,Corto no animado,14.0,130315,243791,65,86,97736,182441,Proyecto corto inventado
+CORTO_SIM_00205,Corto no animado,32.0,473226,48387,41,74,354919,662516,Proyecto corto inventado
+CORTO_SIM_00206,Corto no animado,22.0,156863,315315,93,39,117647,219608,Proyecto corto inventado
+CORTO_SIM_00207,Corto animado,8.0,106397,32586,55,22,79797,148955,Proyecto corto inventado
+CORTO_SIM_00208,Corto animado,17.0,278377,229103,57,16,208782,389727,Proyecto corto inventado
+CORTO_SIM_00209,Corto no animado,18.0,120812,265267,40,82,90609,169136,Proyecto corto inventado
+CORTO_SIM_00210,Corto animado,34.0,302336,213127,84,81,226752,423270,Proyecto corto inventado
+CORTO_SIM_00211,Corto no animado,6.0,57084,192398,43,50,42813,79917,Proyecto corto inventado
+CORTO_SIM_00212,Corto animado,23.0,233190,244155,83,55,174892,326466,Proyecto corto inventado
+CORTO_SIM_00213,Corto no animado,30.0,300095,259290,42,69,225071,420133,Proyecto corto inventado
+CORTO_SIM_00214,Corto animado,26.0,308975,174587,43,24,231731,432565,Proyecto corto inventado
+CORTO_SIM_00215,Corto animado,32.0,400182,205526,67,96,300136,560254,Proyecto corto inventado
+CORTO_SIM_00216,Corto no animado,28.0,139046,85441,73,74,104284,194664,Proyecto corto inventado
+CORTO_SIM_00217,Corto no animado,15.0,195829,91055,66,51,146871,274160,Proyecto corto inventado
+CORTO_SIM_00218,Corto no animado,22.0,169352,105237,58,81,127014,237092,Proyecto corto inventado
+CORTO_SIM_00219,Corto no animado,33.0,378219,134650,57,15,283664,529506,Proyecto corto inventado
+CORTO_SIM_00220,Corto animado,6.0,98345,80975,60,95,73758,137683,Proyecto corto inventado
+CORTO_SIM_00221,Corto no animado,28.0,248494,279824,90,64,186370,347891,Proyecto corto inventado
+CORTO_SIM_00222,Corto animado,32.0,409638,39791,42,92,307228,573493,Proyecto corto inventado
+CORTO_SIM_00223,Corto animado,31.0,371874,69463,45,27,278905,520623,Proyecto corto inventado
+CORTO_SIM_00224,Corto animado,17.0,131444,215654,62,20,98583,184021,Proyecto corto inventado
+CORTO_SIM_00225,Corto animado,38.0,353121,221954,60,49,264840,494369,Proyecto corto inventado
+CORTO_SIM_00226,Corto animado,36.0,423815,195664,81,69,317861,593341,Proyecto corto inventado
+CORTO_SIM_00227,Corto no animado,26.0,138102,237614,81,14,103576,193342,Proyecto corto inventado
+CORTO_SIM_00228,Corto animado,16.0,260699,224799,69,74,195524,364978,Proyecto corto inventado
+CORTO_SIM_00229,Corto animado,21.0,248745,188463,74,15,186558,348243,Proyecto corto inventado
+CORTO_SIM_00230,Corto no animado,20.0,279891,267278,40,46,209918,391847,Proyecto corto inventado
+CORTO_SIM_00231,Corto animado,21.0,243063,135925,95,23,182297,340288,Proyecto corto inventado
+CORTO_SIM_00232,Corto no animado,10.0,50679,290786,86,84,38009,70950,Proyecto corto inventado
+CORTO_SIM_00233,Corto no animado,16.0,144725,100058,79,12,108543,202615,Proyecto corto inventado
+CORTO_SIM_00234,Corto animado,25.0,297498,250495,45,84,223123,416497,Proyecto corto inventado
+CORTO_SIM_00235,Corto no animado,27.0,408933,288033,95,25,306699,572506,Proyecto corto inventado
+CORTO_SIM_00236,Corto no animado,33.0,432041,127108,74,91,324030,604857,Proyecto corto inventado
+CORTO_SIM_00237,Corto no animado,34.0,241361,189285,84,88,181020,337905,Proyecto corto inventado
+CORTO_SIM_00238,Corto animado,19.0,161342,196630,39,31,121006,225878,Proyecto corto inventado
+CORTO_SIM_00239,Corto no animado,6.0,91317,183695,51,58,68487,127843,Proyecto corto inventado
+CORTO_SIM_00240,Corto no animado,38.0,181978,301541,38,88,136483,254769,Proyecto corto inventado
+CORTO_SIM_00241,Corto animado,26.0,377993,72162,90,58,283494,529190,Proyecto corto inventado
+CORTO_SIM_00242,Corto no animado,29.0,214936,263893,88,66,161202,300910,Proyecto corto inventado
+CORTO_SIM_00243,Corto no animado,28.0,154589,251665,42,77,115941,216424,Proyecto corto inventado
+CORTO_SIM_00244,Corto no animado,28.0,375161,181735,59,43,281370,525225,Proyecto corto inventado
+CORTO_SIM_00245,Corto no animado,14.0,94475,255733,44,86,70856,132265,Proyecto corto inventado
+CORTO_SIM_00246,Corto animado,24.0,348072,105619,65,72,261054,487300,Proyecto corto inventado
+CORTO_SIM_00247,Corto animado,30.0,443977,236215,80,73,332982,621567,Proyecto corto inventado
+CORTO_SIM_00248,Corto no animado,18.0,177848,185903,42,20,133386,248987,Proyecto corto inventado
+CORTO_SIM_00249,Corto no animado,7.0,33209,256046,87,73,24906,46492,Proyecto corto inventado
+CORTO_SIM_00250,Corto no animado,37.0,601625,236723,53,47,451218,842275,Proyecto corto inventado
+CORTO_SIM_00251,Corto animado,19.0,99860,177730,61,91,74895,139804,Proyecto corto inventado
+CORTO_SIM_00252,Corto no animado,9.0,49119,183698,62,83,36839,68766,Proyecto corto inventado
+CORTO_SIM_00253,Corto no animado,14.0,127648,30318,89,77,95736,178707,Proyecto corto inventado
+CORTO_SIM_00254,Corto animado,9.0,47351,105661,66,16,35513,66291,Proyecto corto inventado
+CORTO_SIM_00255,Corto no animado,34.0,435419,149914,93,59,326564,609586,Proyecto corto inventado
+CORTO_SIM_00256,Corto no animado,11.0,150251,267837,92,55,112688,210351,Proyecto corto inventado
+CORTO_SIM_00257,Corto animado,14.0,217352,105261,87,40,163014,304292,Proyecto corto inventado
+CORTO_SIM_00258,Corto no animado,36.0,356244,128998,63,20,267183,498741,Proyecto corto inventado
+CORTO_SIM_00259,Corto no animado,21.0,228708,193771,56,42,171531,320191,Proyecto corto inventado
+CORTO_SIM_00260,Corto no animado,26.0,150185,253195,72,71,112638,210259,Proyecto corto inventado
+CORTO_SIM_00261,Corto animado,25.0,212677,40890,47,81,159507,297747,Proyecto corto inventado
+CORTO_SIM_00262,Corto animado,39.0,521092,109266,52,93,390819,729528,Proyecto corto inventado
+CORTO_SIM_00263,Corto animado,3.0,34268,150141,88,87,25701,47975,Proyecto corto inventado
+CORTO_SIM_00264,Corto animado,22.0,121155,40051,90,65,90866,169617,Proyecto corto inventado
+CORTO_SIM_00265,Corto no animado,17.0,236351,210834,95,69,177263,330891,Proyecto corto inventado
+CORTO_SIM_00266,Corto no animado,13.0,173571,201604,38,30,130178,242999,Proyecto corto inventado
+CORTO_SIM_00267,Corto animado,20.0,297157,27161,81,64,222867,416019,Proyecto corto inventado
+CORTO_SIM_00268,Corto animado,36.0,168261,203667,59,65,126195,235565,Proyecto corto inventado
+CORTO_SIM_00269,Corto animado,4.0,61275,303571,44,30,45956,85785,Proyecto corto inventado
+CORTO_SIM_00270,Corto animado,10.0,108268,87127,58,61,81201,151575,Proyecto corto inventado
+CORTO_SIM_00271,Corto animado,12.0,180934,251369,47,19,135700,253307,Proyecto corto inventado
+CORTO_SIM_00272,Corto no animado,37.0,318692,272910,41,45,239019,446168,Proyecto corto inventado
+CORTO_SIM_00273,Corto animado,26.0,409852,84801,86,88,307389,573792,Proyecto corto inventado
+CORTO_SIM_00274,Corto animado,3.0,46617,157868,95,50,34962,65263,Proyecto corto inventado
+CORTO_SIM_00275,Corto no animado,19.0,269988,281163,84,51,202491,377983,Proyecto corto inventado
+CORTO_SIM_00276,Corto animado,20.0,143731,151620,67,28,107798,201223,Proyecto corto inventado
+CORTO_SIM_00277,Corto no animado,8.0,121012,125577,91,81,90759,169416,Proyecto corto inventado
+CORTO_SIM_00278,Corto no animado,23.0,283344,215587,42,87,212508,396681,Proyecto corto inventado
+CORTO_SIM_00279,Corto no animado,13.0,90603,271973,88,13,67952,126844,Proyecto corto inventado
+CORTO_SIM_00280,Corto animado,36.0,445105,193753,44,23,333828,623147,Proyecto corto inventado
+CORTO_SIM_00281,Corto animado,10.0,158151,57858,49,93,118613,221411,Proyecto corto inventado
+CORTO_SIM_00282,Corto animado,16.0,168258,31605,81,68,126193,235561,Proyecto corto inventado
+CORTO_SIM_00283,Corto animado,6.0,89882,146675,84,95,67411,125834,Proyecto corto inventado
+CORTO_SIM_00284,Corto animado,28.0,208785,282658,95,82,156588,292299,Proyecto corto inventado
+CORTO_SIM_00285,Corto animado,20.0,186303,23080,57,39,139727,260824,Proyecto corto inventado
+CORTO_SIM_00286,Corto animado,17.0,217018,263818,55,93,162763,303825,Proyecto corto inventado
+CORTO_SIM_00287,Corto no animado,16.0,154251,152037,42,93,115688,215951,Proyecto corto inventado
+CORTO_SIM_00288,Corto animado,4.0,49002,37028,43,74,36751,68602,Proyecto corto inventado
+CORTO_SIM_00289,Corto animado,34.0,510779,277326,47,31,383084,715090,Proyecto corto inventado
+CORTO_SIM_00290,Corto animado,6.0,84577,106099,77,41,63432,118407,Proyecto corto inventado
+CORTO_SIM_00291,Corto no animado,31.0,492363,314872,59,96,369272,689308,Proyecto corto inventado
+CORTO_SIM_00292,Corto animado,30.0,186101,30858,70,74,139575,260541,Proyecto corto inventado
+CORTO_SIM_00293,Corto no animado,39.0,195687,212595,94,50,146765,273961,Proyecto corto inventado
+CORTO_SIM_00294,Corto no animado,29.0,477015,46329,58,31,357761,667821,Proyecto corto inventado
+CORTO_SIM_00295,Corto no animado,6.0,59236,165257,41,91,44427,82930,Proyecto corto inventado
+CORTO_SIM_00296,Corto no animado,37.0,416254,21935,79,81,312190,582755,Proyecto corto inventado
+CORTO_SIM_00297,Corto no animado,14.0,160337,44407,50,79,120252,224471,Proyecto corto inventado
+CORTO_SIM_00298,Corto no animado,9.0,116399,209055,49,81,87299,162958,Proyecto corto inventado
+CORTO_SIM_00299,Corto no animado,29.0,371107,207683,67,13,278330,519549,Proyecto corto inventado
+CORTO_SIM_00300,Corto animado,15.0,97365,79503,81,90,73023,136311,Proyecto corto inventado
+CORTO_SIM_00301,Corto no animado,24.0,209166,272475,45,93,156874,292832,Proyecto corto inventado
+CORTO_SIM_00302,Corto animado,29.0,147505,238216,61,21,110628,206507,Proyecto corto inventado
+CORTO_SIM_00303,Corto animado,4.0,46206,269166,75,26,34654,64688,Proyecto corto inventado
+CORTO_SIM_00304,Corto animado,25.0,345549,134078,82,54,259161,483768,Proyecto corto inventado
+CORTO_SIM_00305,Corto animado,27.0,407501,78100,57,44,305625,570501,Proyecto corto inventado
+CORTO_SIM_00306,Corto animado,37.0,471329,180929,78,79,353496,659860,Proyecto corto inventado
+CORTO_SIM_00307,Corto animado,21.0,142771,87430,67,41,107078,199879,Proyecto corto inventado
+CORTO_SIM_00308,Corto no animado,23.0,180074,58442,54,57,135055,252103,Proyecto corto inventado
+CORTO_SIM_00309,Corto no animado,8.0,125304,97811,61,28,93978,175425,Proyecto corto inventado
+CORTO_SIM_00310,Corto no animado,6.0,72102,46808,93,15,54076,100942,Proyecto corto inventado
+CORTO_SIM_00311,Corto animado,39.0,307377,198196,83,39,230532,430327,Proyecto corto inventado
+CORTO_SIM_00312,Corto no animado,22.0,348849,272529,49,56,261636,488388,Proyecto corto inventado
+CORTO_SIM_00313,Corto animado,39.0,425818,206012,74,12,319363,596145,Proyecto corto inventado
+CORTO_SIM_00314,Corto no animado,18.0,258115,288594,93,13,193586,361361,Proyecto corto inventado
+CORTO_SIM_00315,Corto no animado,7.0,44173,94068,66,87,33129,61842,Proyecto corto inventado
+CORTO_SIM_00316,Corto animado,24.0,222366,33209,49,40,166774,311312,Proyecto corto inventado
+CORTO_SIM_00317,Corto no animado,31.0,458410,165325,52,72,343807,641774,Proyecto corto inventado
+CORTO_SIM_00318,Corto animado,22.0,333089,68375,85,42,249816,466324,Proyecto corto inventado
+CORTO_SIM_00319,Corto no animado,13.0,187510,97428,77,26,140632,262514,Proyecto corto inventado
+CORTO_SIM_00320,Corto no animado,12.0,186445,81377,91,33,139833,261022,Proyecto corto inventado
+CORTO_SIM_00321,Corto animado,18.0,278694,41322,40,12,209020,390171,Proyecto corto inventado
+CORTO_SIM_00322,Corto no animado,18.0,159256,65613,47,20,119442,222958,Proyecto corto inventado
+CORTO_SIM_00323,Corto animado,21.0,209488,165689,82,11,157116,293283,Proyecto corto inventado
+CORTO_SIM_00324,Corto no animado,31.0,453153,46017,54,12,339864,634414,Proyecto corto inventado
+CORTO_SIM_00325,Corto no animado,25.0,163310,162855,83,42,122482,228634,Proyecto corto inventado
+CORTO_SIM_00326,Corto animado,40.0,217052,157870,59,54,162789,303872,Proyecto corto inventado
+CORTO_SIM_00327,Corto no animado,13.0,144300,233531,83,51,108225,202020,Proyecto corto inventado
+CORTO_SIM_00328,Corto no animado,21.0,211328,319105,46,33,158496,295859,Proyecto corto inventado
+CORTO_SIM_00329,Corto no animado,22.0,171130,283151,42,92,128347,239581,Proyecto corto inventado
+CORTO_SIM_00330,Corto animado,35.0,522949,194044,53,41,392211,732128,Proyecto corto inventado
+CORTO_SIM_00331,Corto no animado,19.0,113953,196736,60,74,85464,159534,Proyecto corto inventado
+CORTO_SIM_00332,Corto animado,27.0,218435,164091,59,56,163826,305809,Proyecto corto inventado
+CORTO_SIM_00333,Corto animado,13.0,183608,246021,61,64,137706,257051,Proyecto corto inventado
+CORTO_SIM_00334,Corto no animado,29.0,337456,269823,55,56,253092,472438,Proyecto corto inventado
+CORTO_SIM_00335,Corto animado,23.0,107810,51069,56,40,80857,150934,Proyecto corto inventado
+CORTO_SIM_00336,Corto no animado,32.0,468848,249280,64,32,351636,656387,Proyecto corto inventado
+CORTO_SIM_00337,Corto no animado,7.0,86583,86411,90,77,64937,121216,Proyecto corto inventado
+CORTO_SIM_00338,Corto no animado,21.0,142267,191650,83,38,106700,199173,Proyecto corto inventado
+CORTO_SIM_00339,Corto animado,4.0,47716,85741,79,42,35787,66802,Proyecto corto inventado
+CORTO_SIM_00340,Corto animado,32.0,240357,161937,90,89,180267,336499,Proyecto corto inventado
+CORTO_SIM_00341,Corto no animado,25.0,127122,131463,83,86,95341,177970,Proyecto corto inventado
+CORTO_SIM_00342,Corto no animado,22.0,184410,171450,75,52,138307,258173,Proyecto corto inventado
+CORTO_SIM_00343,Corto no animado,32.0,217157,190490,57,92,162867,304019,Proyecto corto inventado
+CORTO_SIM_00344,Corto no animado,33.0,350418,84027,75,28,262813,490585,Proyecto corto inventado
+CORTO_SIM_00345,Corto no animado,7.0,64146,158857,41,16,48109,89804,Proyecto corto inventado
+CORTO_SIM_00346,Corto animado,29.0,356651,202621,66,39,267488,499311,Proyecto corto inventado
+CORTO_SIM_00347,Corto animado,37.0,358419,31700,45,71,268814,501786,Proyecto corto inventado
+CORTO_SIM_00348,Corto no animado,15.0,195499,211059,63,77,146624,273698,Proyecto corto inventado
+CORTO_SIM_00349,Corto no animado,40.0,262602,68337,89,66,196951,367642,Proyecto corto inventado
+CORTO_SIM_00350,Corto animado,35.0,345338,241952,95,59,259003,483473,Proyecto corto inventado
+CORTO_SIM_00351,Corto animado,36.0,258988,317791,63,95,194241,362583,Proyecto corto inventado
+CORTO_SIM_00352,Corto animado,39.0,619488,80834,57,34,464616,867283,Proyecto corto inventado
+CORTO_SIM_00353,Corto no animado,24.0,392754,148618,83,10,294565,549855,Proyecto corto inventado
+CORTO_SIM_00354,Corto animado,16.0,133956,19359,64,34,100467,187538,Proyecto corto inventado
+CORTO_SIM_00355,Corto no animado,18.0,101604,118485,93,37,76203,142245,Proyecto corto inventado
+CORTO_SIM_00356,Corto no animado,14.0,160395,8962,62,44,120296,224553,Proyecto corto inventado
+CORTO_SIM_00357,Corto no animado,26.0,374181,119209,42,61,280635,523853,Proyecto corto inventado
+CORTO_SIM_00358,Corto animado,36.0,227053,108509,57,17,170289,317874,Proyecto corto inventado
+CORTO_SIM_00359,Corto no animado,30.0,168845,244098,80,10,126633,236382,Proyecto corto inventado
+CORTO_SIM_00360,Corto no animado,18.0,283989,153300,60,81,212991,397584,Proyecto corto inventado
+CORTO_SIM_00361,Corto no animado,12.0,172803,114841,91,79,129602,241924,Proyecto corto inventado
+CORTO_SIM_00362,Corto animado,23.0,324085,254901,56,54,243063,453719,Proyecto corto inventado
+CORTO_SIM_00363,Corto animado,18.0,201835,5868,93,31,151376,282569,Proyecto corto inventado
+CORTO_SIM_00364,Corto animado,31.0,358073,93288,50,35,268554,501302,Proyecto corto inventado
+CORTO_SIM_00365,Corto animado,29.0,318959,200427,66,44,239219,446542,Proyecto corto inventado
+CORTO_SIM_00366,Corto animado,20.0,322796,75761,48,15,242097,451914,Proyecto corto inventado
+CORTO_SIM_00367,Corto animado,18.0,203545,304214,67,69,152658,284963,Proyecto corto inventado
+CORTO_SIM_00368,Corto animado,18.0,149585,275353,83,44,112188,209419,Proyecto corto inventado
+CORTO_SIM_00369,Corto no animado,16.0,101814,75699,55,59,76360,142539,Proyecto corto inventado
+CORTO_SIM_00370,Corto animado,7.0,112812,122728,61,95,84609,157936,Proyecto corto inventado
+CORTO_SIM_00371,Corto animado,11.0,174593,50316,64,27,130944,244430,Proyecto corto inventado
+CORTO_SIM_00372,Corto no animado,23.0,306919,198338,56,50,230189,429686,Proyecto corto inventado
+CORTO_SIM_00373,Corto no animado,35.0,300275,230833,73,52,225206,420385,Proyecto corto inventado
+CORTO_SIM_00374,Corto animado,7.0,61448,30808,77,72,46086,86027,Proyecto corto inventado
+CORTO_SIM_00375,Corto no animado,19.0,255241,199403,58,52,191430,357337,Proyecto corto inventado
+CORTO_SIM_00376,Corto animado,36.0,534145,258822,79,83,400608,747803,Proyecto corto inventado
+CORTO_SIM_00377,Corto no animado,6.0,40126,196744,56,17,30094,56176,Proyecto corto inventado
+CORTO_SIM_00378,Corto no animado,13.0,213940,109615,92,20,160455,299516,Proyecto corto inventado
+CORTO_SIM_00379,Corto no animado,23.0,258751,300954,85,71,194063,362251,Proyecto corto inventado
+CORTO_SIM_00380,Corto animado,33.0,398340,59188,83,97,298755,557676,Proyecto corto inventado
+CORTO_SIM_00381,Corto no animado,20.0,266026,174862,92,90,199519,372436,Proyecto corto inventado
+CORTO_SIM_00382,Corto animado,8.0,114136,8514,39,43,85602,159790,Proyecto corto inventado
+CORTO_SIM_00383,Corto animado,25.0,380798,229399,67,87,285598,533117,Proyecto corto inventado
+CORTO_SIM_00384,Corto animado,5.0,62344,209268,57,84,46758,87281,Proyecto corto inventado
+CORTO_SIM_00385,Corto no animado,15.0,88498,117614,89,72,66373,123897,Proyecto corto inventado
+CORTO_SIM_00386,Corto animado,39.0,208262,18628,85,80,156196,291566,Proyecto corto inventado
+CORTO_SIM_00387,Corto no animado,4.0,39733,66337,91,81,29799,55626,Proyecto corto inventado
+CORTO_SIM_00388,Corto no animado,14.0,150391,185066,86,25,112793,210547,Proyecto corto inventado
+CORTO_SIM_00389,Corto animado,5.0,65254,70322,43,70,48940,91355,Proyecto corto inventado
+CORTO_SIM_00390,Corto animado,15.0,225913,230593,39,65,169434,316278,Proyecto corto inventado
+CORTO_SIM_00391,Corto animado,12.0,126495,239514,67,58,94871,177093,Proyecto corto inventado
+CORTO_SIM_00392,Corto no animado,12.0,63546,50764,93,12,47659,88964,Proyecto corto inventado
+CORTO_SIM_00393,Corto animado,3.0,41201,76019,58,92,30900,57681,Proyecto corto inventado
+CORTO_SIM_00394,Corto animado,27.0,139153,257564,42,63,104364,194814,Proyecto corto inventado
+CORTO_SIM_00395,Corto animado,24.0,122859,49692,51,35,92144,172002,Proyecto corto inventado
+CORTO_SIM_00396,Corto animado,26.0,263769,88285,55,49,197826,369276,Proyecto corto inventado
+CORTO_SIM_00397,Corto animado,17.0,143028,54638,92,53,107271,200239,Proyecto corto inventado
+CORTO_SIM_00398,Corto animado,27.0,355968,312506,68,67,266976,498355,Proyecto corto inventado
+CORTO_SIM_00399,Corto animado,34.0,348204,313637,49,79,261153,487485,Proyecto corto inventado
+CORTO_SIM_00400,Corto animado,30.0,361188,282741,76,75,270891,505663,Proyecto corto inventado
+CORTO_SIM_00401,Corto animado,32.0,277605,276527,80,51,208203,388647,Proyecto corto inventado
+CORTO_SIM_00402,Corto animado,38.0,342880,73669,91,83,257160,480031,Proyecto corto inventado
+CORTO_SIM_00403,Corto no animado,10.0,56041,95501,82,50,42030,78457,Proyecto corto inventado
+CORTO_SIM_00404,Corto animado,35.0,284373,319090,95,91,213279,398122,Proyecto corto inventado
+CORTO_SIM_00405,Corto animado,7.0,92002,274351,86,78,69001,128802,Proyecto corto inventado
+CORTO_SIM_00406,Corto no animado,20.0,252634,82566,50,48,189475,353687,Proyecto corto inventado
+CORTO_SIM_00407,Corto no animado,40.0,515787,182075,63,86,386840,722101,Proyecto corto inventado
+CORTO_SIM_00408,Corto animado,23.0,330267,56365,59,35,247700,462373,Proyecto corto inventado
+CORTO_SIM_00409,Corto no animado,16.0,211481,136599,56,18,158610,296073,Proyecto corto inventado
+CORTO_SIM_00410,Corto animado,28.0,277198,216680,45,94,207898,388077,Proyecto corto inventado
+CORTO_SIM_00411,Corto no animado,6.0,37417,118629,88,29,28062,52383,Proyecto corto inventado
+CORTO_SIM_00412,Corto no animado,21.0,233064,293128,51,20,174798,326289,Proyecto corto inventado
+CORTO_SIM_00413,Corto no animado,12.0,124066,47244,60,55,93049,173692,Proyecto corto inventado
+CORTO_SIM_00414,Corto no animado,15.0,141195,16073,62,70,105896,197673,Proyecto corto inventado
+CORTO_SIM_00415,Corto animado,28.0,380011,6865,65,14,285008,532015,Proyecto corto inventado
+CORTO_SIM_00416,Corto no animado,37.0,382164,223628,94,59,286623,535029,Proyecto corto inventado
+CORTO_SIM_00417,Corto animado,18.0,112098,142147,53,59,84073,156937,Proyecto corto inventado
+CORTO_SIM_00418,Corto animado,25.0,184528,90265,67,47,138396,258339,Proyecto corto inventado
+CORTO_SIM_00419,Corto no animado,22.0,159337,240713,73,69,119502,223071,Proyecto corto inventado
+CORTO_SIM_00420,Corto no animado,26.0,208358,227390,53,32,156268,291701,Proyecto corto inventado
+CORTO_SIM_00421,Corto animado,6.0,37669,122455,44,61,28251,52736,Proyecto corto inventado
+CORTO_SIM_00422,Corto no animado,22.0,246605,177985,64,43,184953,345247,Proyecto corto inventado
+CORTO_SIM_00423,Corto animado,10.0,122412,281549,90,83,91809,171376,Proyecto corto inventado
+CORTO_SIM_00424,Corto animado,3.0,40744,112818,89,15,30558,57041,Proyecto corto inventado
+CORTO_SIM_00425,Corto no animado,40.0,254054,62366,88,67,190540,355675,Proyecto corto inventado
+CORTO_SIM_00426,Corto no animado,39.0,571632,157380,56,89,428724,800284,Proyecto corto inventado
+CORTO_SIM_00427,Corto animado,13.0,177704,103691,40,58,133278,248785,Proyecto corto inventado
+CORTO_SIM_00428,Corto animado,3.0,32511,85593,47,11,24383,45515,Proyecto corto inventado
+CORTO_SIM_00429,Corto animado,12.0,79791,317577,59,33,59843,111707,Proyecto corto inventado
+CORTO_SIM_00430,Corto animado,33.0,359830,13298,90,80,269872,503761,Proyecto corto inventado
+CORTO_SIM_00431,Corto no animado,39.0,403192,242954,81,53,302394,564468,Proyecto corto inventado
+CORTO_SIM_00432,Corto animado,4.0,53481,276991,50,69,40110,74873,Proyecto corto inventado
+CORTO_SIM_00433,Corto animado,37.0,421171,17561,64,83,315878,589639,Proyecto corto inventado
+CORTO_SIM_00434,Corto no animado,29.0,151084,191679,83,81,113313,211517,Proyecto corto inventado
+CORTO_SIM_00435,Corto animado,26.0,304919,281413,66,40,228689,426886,Proyecto corto inventado
+CORTO_SIM_00436,Corto animado,9.0,50142,278510,73,51,37606,70198,Proyecto corto inventado
+CORTO_SIM_00437,Corto animado,33.0,262533,269326,46,30,196899,367546,Proyecto corto inventado
+CORTO_SIM_00438,Corto no animado,18.0,291563,264770,73,40,218672,408188,Proyecto corto inventado
+CORTO_SIM_00439,Corto animado,23.0,320178,305326,41,10,240133,448249,Proyecto corto inventado
+CORTO_SIM_00440,Corto animado,7.0,96279,131825,60,61,72209,134790,Proyecto corto inventado
+CORTO_SIM_00441,Corto animado,5.0,43384,286220,79,51,32538,60737,Proyecto corto inventado
+CORTO_SIM_00442,Corto animado,26.0,312275,266317,54,51,234206,437185,Proyecto corto inventado
+CORTO_SIM_00443,Corto no animado,20.0,208810,250604,50,57,156607,292334,Proyecto corto inventado
+CORTO_SIM_00444,Corto no animado,21.0,300571,207302,85,49,225428,420799,Proyecto corto inventado
+CORTO_SIM_00445,Corto no animado,33.0,175297,56470,68,51,131472,245415,Proyecto corto inventado
+CORTO_SIM_00446,Corto animado,30.0,326895,283158,75,55,245171,457653,Proyecto corto inventado
+CORTO_SIM_00447,Corto no animado,16.0,153761,98941,46,48,115320,215265,Proyecto corto inventado
+CORTO_SIM_00448,Corto animado,23.0,347338,168054,79,53,260503,486273,Proyecto corto inventado
+CORTO_SIM_00449,Corto animado,9.0,146936,261801,89,76,110202,205710,Proyecto corto inventado
+CORTO_SIM_00450,Corto no animado,27.0,175115,24027,85,59,131336,245160,Proyecto corto inventado
+CORTO_SIM_00451,Corto no animado,10.0,48846,132028,73,50,36634,68384,Proyecto corto inventado
+CORTO_SIM_00452,Corto animado,8.0,128868,137492,69,90,96651,180415,Proyecto corto inventado
+CORTO_SIM_00453,Corto animado,19.0,302997,120472,48,47,227247,424195,Proyecto corto inventado
+CORTO_SIM_00454,Corto no animado,14.0,98166,220505,70,24,73624,137432,Proyecto corto inventado
+CORTO_SIM_00455,Corto animado,27.0,436325,88479,43,25,327243,610855,Proyecto corto inventado
+CORTO_SIM_00456,Corto animado,8.0,53923,290742,45,85,40442,75492,Proyecto corto inventado
+CORTO_SIM_00457,Corto no animado,24.0,261658,169730,47,65,196243,366321,Proyecto corto inventado
+CORTO_SIM_00458,Corto animado,37.0,439280,285293,49,38,329460,614992,Proyecto corto inventado
+CORTO_SIM_00459,Corto no animado,16.0,142016,165338,61,17,106512,198822,Proyecto corto inventado
+CORTO_SIM_00460,Corto animado,3.0,41545,13544,70,73,31158,58162,Proyecto corto inventado
+CORTO_SIM_00461,Corto no animado,19.0,287433,79632,74,14,215574,402406,Proyecto corto inventado
+CORTO_SIM_00462,Corto animado,21.0,117178,240364,85,68,87883,164049,Proyecto corto inventado
+CORTO_SIM_00463,Corto animado,9.0,69786,237136,86,30,52339,97700,Proyecto corto inventado
+CORTO_SIM_00464,Corto animado,39.0,590901,59003,46,83,443175,827261,Proyecto corto inventado
+CORTO_SIM_00465,Corto no animado,13.0,147150,271621,50,53,110362,206010,Proyecto corto inventado
+CORTO_SIM_00466,Corto animado,10.0,149102,26245,50,21,111826,208742,Proyecto corto inventado
+CORTO_SIM_00467,Corto animado,4.0,46998,297481,44,76,35248,65797,Proyecto corto inventado
+CORTO_SIM_00468,Corto no animado,18.0,228663,138305,62,24,171497,320128,Proyecto corto inventado
+CORTO_SIM_00469,Corto animado,15.0,244447,218613,73,41,183335,342225,Proyecto corto inventado
+CORTO_SIM_00470,Corto animado,29.0,281943,168954,86,93,211457,394720,Proyecto corto inventado
+CORTO_SIM_00471,Corto animado,37.0,184646,129744,56,90,138484,258504,Proyecto corto inventado
+CORTO_SIM_00472,Corto animado,40.0,192528,307673,45,65,144396,269539,Proyecto corto inventado
+CORTO_SIM_00473,Corto animado,27.0,128980,266177,44,46,96735,180572,Proyecto corto inventado
+CORTO_SIM_00474,Corto animado,5.0,79558,163269,68,66,59668,111381,Proyecto corto inventado
+CORTO_SIM_00475,Corto animado,13.0,191106,135802,71,70,143329,267548,Proyecto corto inventado
+CORTO_SIM_00476,Corto animado,38.0,277848,271345,46,54,208386,388987,Proyecto corto inventado
+CORTO_SIM_00477,Corto animado,22.0,196756,94936,91,59,147567,275458,Proyecto corto inventado
+CORTO_SIM_00478,Corto no animado,34.0,228410,5588,74,97,171307,319774,Proyecto corto inventado
+CORTO_SIM_00479,Corto no animado,12.0,154397,284675,64,27,115797,216155,Proyecto corto inventado
+CORTO_SIM_00480,Corto animado,15.0,205830,304021,59,96,154372,288162,Proyecto corto inventado
+SER_214310,Animación catálogo,68.0,9491968,231397,77,80,7118976,13288755,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_78459,Animación catálogo,98.0,10183292,171048,76,65,7637469,14256608,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_192911,Animación catálogo,83.0,4191810,131953,42,41,3143857,5868534,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_44314,Animación catálogo,98.0,13118841,118489,85,31,9839130,18366377,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1205229,Animación catálogo,68.0,11063922,119143,51,97,8297941,15489490,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_119873,Animación catálogo,98.0,15725676,113820,87,69,11794257,22015946,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_252520,Animación catálogo,68.0,3535197,78318,66,60,2651397,4949275,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_70491,Animación catálogo,83.0,10139886,93117,59,44,7604914,14195840,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_874299,Animación catálogo,68.0,7789165,245667,49,23,5841873,10904831,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_592983,Animación catálogo,40.0,3252031,216154,52,69,2439023,4552843,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1014505,Animación catálogo,83.0,6912328,255527,60,44,5184246,9677259,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_194986,Animación catálogo,110.0,5508089,266525,45,28,4131066,7711324,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_80720,Animación catálogo,98.0,10157300,84690,86,90,7617975,14220220,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_196944,Animación catálogo,110.0,10799578,258686,55,72,8099683,15119409,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_66390,Animación catálogo,68.0,8593956,104747,87,92,6445467,12031538,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_74183,Animación catálogo,40.0,4786174,161497,82,77,3589630,6700643,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_154340,Animación catálogo,40.0,5018131,148576,76,64,3763598,7025383,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_78204,Animación catálogo,40.0,3371073,309162,73,66,2528304,4719502,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_92685,Animación catálogo,40.0,4641574,60633,56,75,3481180,6498203,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_217449,Animación catálogo,110.0,17727364,253060,49,42,13295523,24818309,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_206324,Animación catálogo,110.0,11023326,167898,68,16,8267494,15432656,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_97645,Animación catálogo,83.0,11648111,16177,91,89,8736083,16307355,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_72237,Animación catálogo,83.0,8357385,204513,47,45,6268038,11700339,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_464882,Animación catálogo,98.0,15557774,92308,94,15,11668330,21780883,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61923,Animación catálogo,110.0,15048956,16911,73,72,11286717,21068538,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_71689,Animación catálogo,83.0,7143096,210108,56,24,5357322,10000334,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_84669,Animación catálogo,110.0,5398179,117287,70,13,4048634,7557450,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_272059,Animación catálogo,40.0,6086928,255845,69,26,4565196,8521699,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_242828,Animación catálogo,83.0,12423143,122362,90,68,9317357,17392400,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_598331,Animación catálogo,40.0,5040824,305663,79,97,3780618,7057153,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_761898,Animación catálogo,98.0,13288436,112499,67,19,9966327,18603810,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_81694,Animación catálogo,110.0,16323514,6843,82,57,12242635,22852919,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_823609,Animación catálogo,110.0,14698254,98812,47,42,11023690,20577555,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_206878,Animación catálogo,83.0,7725674,175280,64,20,5794255,10815943,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_53809,Animación catálogo,83.0,8284655,242034,63,60,6213491,11598517,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1058732,Animación catálogo,98.0,5931316,104974,80,87,4448487,8303842,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_893712,Animación catálogo,98.0,7428732,313655,80,64,5571549,10400224,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_100617,Animación catálogo,110.0,11407153,124983,56,43,8555364,15970014,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_45853,Animación catálogo,98.0,6678927,180259,51,72,5009195,9350497,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_99995,Animación catálogo,40.0,3017604,293502,68,78,2263203,4224645,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_117706,Animación catálogo,40.0,2650051,319325,69,60,1987538,3710071,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_230124,Animación catálogo,83.0,4341670,46061,54,35,3256252,6078338,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_431580,Animación catálogo,40.0,6108965,163126,60,90,4581723,8552551,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_81190,Animación catálogo,110.0,8763684,160495,46,23,6572763,12269157,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_282728,Animación catálogo,110.0,9617020,124750,54,10,7212765,13463828,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_289143,Animación catálogo,83.0,12317122,243159,62,90,9237841,17243970,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_680041,Animación catálogo,83.0,5907379,309070,59,48,4430534,8270330,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_460790,Animación catálogo,110.0,7988226,303848,66,47,5991169,11183516,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_64572,Animación catálogo,68.0,10531206,52485,67,18,7898404,14743688,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_308447,Animación catálogo,98.0,9999147,79985,89,60,7499360,13998805,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_118956,Animación catálogo,98.0,8684738,180022,41,58,6513553,12158633,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_483685,Animación catálogo,83.0,11699944,141587,75,68,8774958,16379921,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_70327,Animación catálogo,110.0,13509747,200917,66,37,10132310,18913645,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_491633,Animación catálogo,110.0,17114971,274754,75,39,12836228,23960959,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_251483,Animación catálogo,110.0,10910642,247852,88,83,8182981,15274898,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_243141,Animación catálogo,83.0,7603790,137785,75,19,5702842,10645306,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71026,Animación catálogo,83.0,5288911,170903,87,22,3966683,7404475,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_87491,Animación catálogo,40.0,3429392,159689,57,67,2572044,4801148,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_127473,Animación catálogo,40.0,1947930,223529,75,32,1460947,2727102,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_45211,Animación catálogo,110.0,10559179,159639,64,15,7919384,14782850,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_284019,Animación catálogo,68.0,6526250,30213,56,63,4894687,9136750,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_457249,Animación catálogo,110.0,11840298,10144,51,81,8880223,16576417,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_72026,Animación catálogo,83.0,10692442,298602,81,59,8019331,14969418,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_271948,Animación catálogo,110.0,6417216,188051,69,95,4812912,8984102,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1104844,Animación catálogo,110.0,14768285,250362,92,19,11076213,20675599,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1030588,Animación catálogo,110.0,6994254,22509,45,66,5245690,9791955,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_122369,Animación catálogo,68.0,10004387,281416,55,60,7503290,14006141,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_56998,Animación catálogo,110.0,16603114,238999,53,70,12452335,23244359,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_51492,Animación catálogo,110.0,6400325,306361,54,41,4800243,8960455,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_90937,Animación catálogo,110.0,13608656,31885,71,31,10206492,19052118,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_10192,Animación catálogo,110.0,8037185,315607,49,22,6027888,11252059,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_326215,Animación catálogo,40.0,3331066,277991,76,93,2498299,4663492,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_72197,Animación catálogo,68.0,10744252,219584,91,22,8058189,15041952,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_115236,Animación catálogo,83.0,6503784,194065,55,24,4877838,9105297,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71493,Animación catálogo,68.0,3454980,170171,53,96,2591235,4836972,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_256690,Animación catálogo,68.0,11031600,66903,55,74,8273700,15444239,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_732670,Animación catálogo,110.0,10790091,113811,91,43,8092568,15106127,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_850818,Animación catálogo,98.0,4731648,112838,40,70,3548736,6624307,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_84154,Animación catálogo,40.0,3346927,313728,77,14,2510195,4685697,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_63525,Animación catálogo,110.0,8601011,297884,53,55,6450758,12041415,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_213791,Animación catálogo,98.0,8102760,257962,50,46,6077070,11343864,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_425104,Animación catálogo,98.0,5323316,250975,60,26,3992487,7452642,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_618355,Animación catálogo,110.0,7066013,178030,87,23,5299509,9892418,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_225353,Animación catálogo,40.0,5210792,47306,71,69,3908094,7295108,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_68135,Animación catálogo,110.0,8476811,202653,67,56,6357608,11867535,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_109125,Animación catálogo,68.0,5957353,21696,46,45,4468014,8340294,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_60789,Animación catálogo,40.0,4832356,122070,54,33,3624267,6765298,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_45306,Animación catálogo,98.0,9740469,36829,74,28,7305351,13636656,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_81983,Animación catálogo,83.0,9142644,157544,60,48,6856983,12799701,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_139612,Animación catálogo,98.0,5434666,237731,83,68,4075999,7608532,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_109330,Animación catálogo,110.0,14903717,97886,79,30,11177787,20865203,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_64956,Animación catálogo,68.0,5282017,73351,93,58,3961512,7394823,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_32726,Animación catálogo,110.0,15463433,102460,80,63,11597574,21648806,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_103962,Animación catálogo,40.0,2943490,139656,70,21,2207617,4120885,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_60827,Animación catálogo,40.0,5512301,115299,75,55,4134225,7717221,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_81900,Animación catálogo,110.0,9243887,43379,40,26,6932915,12941441,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_93241,Animación catálogo,68.0,7355462,201700,54,95,5516596,10297646,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71867,Animación catálogo,98.0,14295804,33244,69,55,10721853,20014125,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_121093,Animación catálogo,68.0,9103418,235075,49,91,6827563,12744785,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_229405,Animación catálogo,40.0,2483005,196931,83,35,1862253,3476207,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_292177,Animación catálogo,68.0,6218002,139355,73,48,4663501,8705202,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_38559,Animación catálogo,68.0,10789309,79863,38,44,8091981,15105032,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_428288,Animación catálogo,68.0,4686952,59557,43,73,3515214,6561732,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_62640,Animación catálogo,98.0,13427656,162577,65,37,10070742,18798718,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_62430,Animación catálogo,83.0,5483313,167760,81,27,4112484,7676638,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_49953,Animación catálogo,40.0,5755149,161993,90,61,4316361,8057208,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_241594,Animación catálogo,110.0,15764207,145520,47,27,11823155,22069889,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_241535,Animación catálogo,83.0,7711774,254914,64,11,5783830,10796483,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_43295,Animación catálogo,110.0,14718370,269872,82,21,11038777,20605718,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_408355,Animación catálogo,40.0,6253617,150178,68,94,4690212,8755063,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_195926,Animación catálogo,68.0,3793190,83621,47,26,2844892,5310466,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_96658,Animación catálogo,83.0,6734700,104002,86,93,5051025,9428580,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_139060,Animación catálogo,40.0,1968979,310423,77,41,1476734,2756570,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_60964,Animación catálogo,110.0,7539350,295718,92,95,5654512,10555090,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_63663,Animación catálogo,110.0,14615021,178946,78,89,10961265,20461029,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_195352,Animación catálogo,98.0,8446387,143489,40,70,6334790,11824941,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61398,Animación catálogo,40.0,3877163,287379,57,86,2907872,5428028,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_79621,Animación catálogo,40.0,1974874,45191,68,62,1481155,2764823,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_66149,Animación catálogo,40.0,6496555,206949,82,95,4872416,9095177,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_33955,Animación catálogo,98.0,12734181,251636,44,36,9550635,17827853,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_236144,Animación catálogo,68.0,6545165,97023,40,19,4908873,9163231,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_776835,Animación catálogo,83.0,8828039,205613,90,14,6621029,12359254,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_154716,Animación catálogo,110.0,8414175,160685,65,94,6310631,11779845,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_214823,Animación catálogo,68.0,5650752,241372,58,53,4238064,7911052,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_63576,Animación catálogo,68.0,8921642,292658,70,61,6691231,12490298,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_33793,Animación catálogo,40.0,5293086,281435,71,53,3969814,7410320,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_67034,Animación catálogo,98.0,13410009,221785,49,97,10057506,18774012,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61461,Animación catálogo,98.0,15492293,45374,78,73,11619219,21689210,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_222787,Animación catálogo,110.0,18126996,234446,70,61,13595247,25377794,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_719088,Animación catálogo,98.0,10146169,29603,52,60,7609626,14204636,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_26187,Animación catálogo,98.0,11519519,203990,79,96,8639639,16127326,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_749618,Animación catálogo,40.0,2583235,166289,42,62,1937426,3616529,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_42408,Animación catálogo,40.0,4101260,5491,46,67,3075945,5741764,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_255384,Animación catálogo,110.0,7438011,5630,45,91,5578508,10413215,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_768744,Animación catálogo,110.0,16469976,53263,54,15,12352482,23057966,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61259,Animación catálogo,40.0,4675443,274872,92,35,3506582,6545620,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_676727,Animación catálogo,83.0,9983023,305135,64,68,7487267,13976232,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_255868,Animación catálogo,98.0,8121476,194544,44,39,6091107,11370066,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_53020,Animación catálogo,68.0,10063378,97490,57,49,7547533,14088729,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_60806,Animación catálogo,40.0,3410351,69341,92,94,2557763,4774491,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_202821,Animación catálogo,68.0,5430485,87671,94,38,4072863,7602678,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_62495,Animación catálogo,110.0,5638722,141458,53,55,4229041,7894210,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_870360,Animación catálogo,83.0,11296553,252151,43,38,8472414,15815174,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_44896,Animación catálogo,68.0,4702812,44910,69,27,3527109,6583936,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_49471,Animación catálogo,40.0,6376273,145929,93,35,4782204,8926782,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_159824,Animación catálogo,110.0,17758003,220902,59,20,13318502,24861204,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_810506,Animación catálogo,68.0,4870394,253929,60,36,3652795,6818551,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_46302,Animación catálogo,40.0,5265241,198959,58,58,3948930,7371337,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_608826,Animación catálogo,40.0,5680083,312453,75,67,4260062,7952116,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_258912,Animación catálogo,110.0,12856744,37285,77,79,9642558,17999441,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_41988,Animación catálogo,83.0,12188989,118252,94,76,9141741,17064584,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_83558,Animación catálogo,83.0,6831974,135836,95,72,5123980,9564763,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_70878,Animación catálogo,110.0,8311595,61962,53,91,6233696,11636233,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_31967,Animación catálogo,110.0,15453900,209381,79,61,11590425,21635460,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_219250,Animación catálogo,40.0,4403065,13346,84,46,3302298,6164291,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_68146,Animación catálogo,110.0,11556506,230994,95,88,8667379,16179108,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1154598,Animación catálogo,110.0,10234352,301614,82,27,7675764,14328092,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_62861,Animación catálogo,98.0,15840063,233284,94,25,11880047,22176088,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_70716,Animación catálogo,110.0,6794782,93684,78,57,5096086,9512694,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_453191,Animación catálogo,110.0,10756669,140505,55,73,8067501,15059336,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_69084,Animación catálogo,110.0,8970956,243481,60,20,6728217,12559338,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_637462,Animación catálogo,68.0,5541291,299823,42,68,4155968,7757807,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_17730,Animación catálogo,40.0,4079652,217952,66,50,3059739,5711512,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_347183,Animación catálogo,83.0,12297831,95682,53,71,9223373,17216963,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_76494,Animación catálogo,110.0,17477154,298625,94,12,13107865,24468015,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_93456,Animación catálogo,83.0,5570787,296841,66,39,4178090,7799101,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_69346,Animación catálogo,83.0,10788697,108087,78,63,8091522,15104175,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_461078,Animación catálogo,40.0,5955936,129285,91,47,4466952,8338310,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_83095,Animación catálogo,68.0,9354077,85377,73,15,7015557,13095707,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_158373,Animación catálogo,83.0,10021790,315496,46,82,7516342,14030506,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_96420,Animación catálogo,68.0,4061377,68036,80,41,3046032,5685927,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_55453,Animación catálogo,40.0,4668350,185145,60,12,3501262,6535690,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_62568,Animación catálogo,68.0,10861826,217586,44,32,8146369,15206556,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_201676,Animación catálogo,98.0,6054655,88985,65,87,4540991,8476517,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_45213,Animación catálogo,40.0,4779006,41417,60,89,3584254,6690608,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_222608,Animación catálogo,40.0,3155433,82159,72,83,2366574,4417606,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_412117,Animación catálogo,83.0,8142423,67819,39,84,6106817,11399392,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61791,Animación catálogo,98.0,15713057,297593,43,62,11784792,21998279,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71388,Animación catálogo,110.0,11205181,234818,49,18,8403885,15687253,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_76420,Animación catálogo,110.0,10642177,70087,70,58,7981632,14899047,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_121734,Animación catálogo,83.0,9096883,196899,74,25,6822662,12735636,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_76941,Animación catálogo,83.0,12847282,39866,87,87,9635461,17986194,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_329020,Animación catálogo,68.0,10658848,72710,46,13,7994136,14922387,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_845322,Animación catálogo,110.0,13877436,51062,86,41,10408077,19428410,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_205343,Animación catálogo,40.0,5498917,171832,64,13,4124187,7698483,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_65086,Animación catálogo,98.0,5377714,243451,43,34,4033285,7528799,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_119441,Animación catálogo,98.0,10401038,10047,46,21,7800778,14561453,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_88062,Animación catálogo,68.0,8927426,260958,68,71,6695569,12498396,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_77950,Animación catálogo,83.0,7594849,155594,41,83,5696136,10632788,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_67048,Animación catálogo,110.0,17561653,276832,68,19,13171239,24586314,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_892153,Animación catálogo,40.0,5202667,266100,51,59,3902000,7283733,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_69291,Animación catálogo,40.0,4510210,80580,86,62,3382657,6314294,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_494471,Animación catálogo,40.0,4159819,23927,77,22,3119864,5823746,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_32037,Animación catálogo,40.0,5234389,126609,46,14,3925791,7328144,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_718100,Animación catálogo,68.0,7882125,69385,81,24,5911593,11034975,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_79030,Animación catálogo,83.0,10074203,90441,39,41,7555652,14103884,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_80623,Animación catálogo,83.0,8086640,169427,38,19,6064980,11321296,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_213424,Animación catálogo,40.0,1988247,104152,62,30,1491185,2783545,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_116977,Animación catálogo,40.0,5087080,72524,63,46,3815310,7121912,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1425816,Animación catálogo,98.0,7873634,288832,79,81,5905225,11023087,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_237224,Animación catálogo,83.0,7587958,126942,91,39,5690968,10623141,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_156898,Animación catálogo,83.0,6073409,107517,42,74,4555056,8502772,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61175,Animación catálogo,98.0,9777082,166878,45,15,7332811,13687914,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_139287,Animación catálogo,40.0,2320647,277422,75,86,1740485,3248905,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_105044,Animación catálogo,110.0,12833175,303907,41,76,9624881,17966445,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_30873,Animación catálogo,40.0,5113088,126801,77,53,3834816,7158323,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_458253,Animación catálogo,40.0,2108622,278233,82,94,1581466,2952070,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_93256,Animación catálogo,83.0,8516708,135526,72,24,6387531,11923391,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_735364,Animación catálogo,40.0,4409424,26924,77,91,3307068,6173193,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_207347,Animación catálogo,83.0,5488358,46161,81,53,4116268,7683701,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_247859,Animación catálogo,98.0,6190976,64271,62,88,4643232,8667366,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_46860,Animación catálogo,83.0,12169400,178318,56,74,9127050,17037160,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_75868,Animación catálogo,40.0,2941544,196513,43,36,2206158,4118161,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_53052,Animación catálogo,110.0,5918808,220573,67,47,4439106,8286331,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_114674,Animación catálogo,98.0,12681631,39920,81,36,9511223,17754283,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_229614,Animación catálogo,40.0,2673692,150630,45,93,2005269,3743168,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_838240,Animación catálogo,110.0,9123839,173575,64,61,6842879,12773374,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_75491,Animación catálogo,40.0,2965342,30919,84,38,2224006,4151478,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_686941,Animación catálogo,40.0,5663479,97783,75,96,4247609,7928870,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_62227,Animación catálogo,110.0,6922874,23335,57,91,5192155,9692023,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_243345,Animación catálogo,110.0,16228844,294857,42,75,12171633,22720381,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1290938,Animación catálogo,68.0,7762840,203567,80,70,5822130,10867976,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_76570,Animación catálogo,83.0,4964861,290642,41,52,3723645,6950805,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_278704,Animación catálogo,83.0,13127377,207862,72,68,9845532,18378327,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_560044,Animación catálogo,68.0,6729490,228997,78,92,5047117,9421286,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_998731,Animación catálogo,40.0,2086312,254255,83,54,1564734,2920836,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_51481,Animación catálogo,98.0,14988583,40187,80,18,11241437,20984016,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61435,Animación catálogo,83.0,10911656,101279,91,16,8183742,15276318,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_121094,Animación catálogo,98.0,12450082,285740,63,77,9337561,17430114,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_326359,Animación catálogo,68.0,9799684,88435,73,75,7349763,13719557,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_922806,Animación catálogo,68.0,10634898,291181,95,36,7976173,14888857,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_94039,Animación catálogo,98.0,13961561,192042,85,93,10471170,19546185,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_5559,Animación catálogo,83.0,6890294,316039,70,80,5167720,9646411,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_211349,Animación catálogo,98.0,11007729,262512,57,69,8255796,15410820,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_153158,Animación catálogo,40.0,6069635,95098,94,64,4552226,8497489,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61374,Animación catálogo,68.0,3554448,45802,79,41,2665836,4976227,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_569094,Animación catálogo,98.0,14944357,42458,56,96,11208267,20922099,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_67460,Animación catálogo,83.0,3991318,24751,59,22,2993488,5587845,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_477779,Animación catálogo,40.0,3104992,190386,54,14,2328744,4346988,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_202905,Animación catálogo,98.0,6687553,56488,93,35,5015664,9362574,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_209829,Animación catálogo,110.0,16914708,252708,53,48,12686031,23680591,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_42042,Animación catálogo,83.0,10996644,180622,48,87,8247483,15395301,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_431803,Animación catálogo,98.0,10768746,314459,80,78,8076559,15076244,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_42505,Animación catálogo,110.0,7481060,311633,60,32,5610795,10473484,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_132601,Animación catálogo,68.0,8716643,110432,57,75,6537482,12203300,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1175942,Animación catálogo,110.0,12059327,93150,83,70,9044495,16883057,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_102788,Animación catálogo,83.0,6329231,290542,43,14,4746923,8860923,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_51793,Animación catálogo,83.0,12247812,253567,38,39,9185859,17146936,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_201967,Animación catálogo,40.0,5814407,230995,73,54,4360805,8140169,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61379,Animación catálogo,98.0,13599258,34925,58,49,10199443,19038961,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_194774,Animación catálogo,68.0,7386293,82155,68,18,5539719,10340810,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_19123,Animación catálogo,68.0,8238765,10462,86,85,6179073,11534271,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_426889,Animación catálogo,68.0,3372086,183936,95,46,2529064,4720920,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_664850,Animación catálogo,110.0,13850000,240593,88,65,10387500,19390000,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61751,Animación catálogo,83.0,6055786,286200,50,38,4541839,8478100,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_234586,Animación catálogo,68.0,9428377,268320,95,64,7071282,13199727,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_665251,Animación catálogo,98.0,9424689,43301,72,39,7068516,13194564,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1088812,Animación catálogo,40.0,5207849,16178,59,12,3905886,7290988,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_554594,Animación catálogo,98.0,13112544,42089,65,79,9834408,18357561,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_111312,Animación catálogo,110.0,5696761,123868,55,29,4272570,7975465,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_44595,Animación catálogo,98.0,14324591,261058,89,65,10743443,20054427,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_381719,Animación catálogo,68.0,9563415,67314,41,19,7172561,13388781,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_477776,Animación catálogo,83.0,7053837,135715,93,91,5290377,9875371,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_224207,Animación catálogo,40.0,2879376,126800,65,57,2159532,4031126,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_330457,Animación catálogo,40.0,3086061,206467,41,50,2314545,4320485,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71003,Animación catálogo,98.0,5140792,72562,94,41,3855594,7197108,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_78179,Animación catálogo,98.0,9118534,57588,62,75,6838900,12765947,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_417047,Animación catálogo,83.0,11396481,66749,54,36,8547360,15955073,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_103085,Animación catálogo,68.0,10592221,8037,94,90,7944165,14829109,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_276905,Animación catálogo,68.0,7306097,248493,38,95,5479572,10228535,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_50388,Animación catálogo,68.0,7956816,205367,89,41,5967612,11139542,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_258680,Animación catálogo,98.0,6465370,180301,42,48,4849027,9051518,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_244225,Animación catálogo,98.0,14369055,292134,48,39,10776791,20116677,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_74495,Animación catálogo,68.0,10532102,216798,44,50,7899076,14744942,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_70617,Animación catálogo,98.0,12449136,145727,48,75,9336852,17428790,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_76704,Animación catálogo,110.0,9441458,31939,91,94,7081093,13218041,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_536108,Animación catálogo,83.0,4767526,286690,73,75,3575644,6674536,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_638134,Animación catálogo,68.0,4613113,56660,46,23,3459834,6458358,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1203329,Animación catálogo,68.0,4030141,48934,57,31,3022605,5642197,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_118301,Animación catálogo,68.0,9795043,162541,73,75,7346282,13713060,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_78239,Animación catálogo,98.0,7134758,225519,38,31,5351068,9988661,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_664236,Animación catálogo,98.0,11001045,181771,40,44,8250783,15401462,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1189423,Animación catálogo,98.0,11419545,241210,91,92,8564658,15987362,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_120422,Animación catálogo,40.0,2805633,15267,93,88,2104224,3927886,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_287590,Animación catálogo,98.0,14948161,106148,54,66,11211120,20927425,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_323661,Animación catálogo,68.0,10669907,127602,42,63,8002430,14937869,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_270413,Animación catálogo,110.0,12397916,143087,60,75,9298437,17357082,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_213883,Animación catálogo,110.0,7802877,134904,67,97,5852157,10924027,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_776305,Animación catálogo,98.0,13840482,77148,87,22,10380361,19376674,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_63157,Animación catálogo,110.0,10430130,230938,63,63,7822597,14602182,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_80020,Animación catálogo,83.0,11323608,289773,52,82,8492706,15853051,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_93337,Animación catálogo,40.0,2997772,119002,79,88,2248329,4196880,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71907,Animación catálogo,68.0,7571783,213759,65,91,5678837,10600496,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_929563,Animación catálogo,68.0,7259599,314627,41,34,5444699,10163438,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_220150,Animación catálogo,68.0,9365920,131918,81,47,7024440,13112288,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_350650,Animación catálogo,98.0,14023023,66975,72,89,10517267,19632232,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_211134,Animación catálogo,110.0,6629943,216217,61,32,4972457,9281920,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_461758,Animación catálogo,40.0,4111657,82096,40,66,3083742,5756319,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_74089,Animación catálogo,68.0,11047615,242098,56,22,8285711,15466660,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_80671,Animación catálogo,98.0,6448559,256736,50,14,4836419,9027982,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_428707,Animación catálogo,68.0,3655502,48486,78,32,2741626,5117702,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_72013,Animación catálogo,40.0,3392747,175972,41,43,2544560,4749845,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_84516,Animación catálogo,40.0,5860262,35622,92,87,4395196,8204366,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_277881,Animación catálogo,40.0,3600479,193266,78,86,2700359,5040670,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_89825,Animación catálogo,40.0,5955892,261065,63,54,4466919,8338248,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1078012,Animación catálogo,83.0,9983261,292922,77,37,7487445,13976565,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_61520,Animación catálogo,68.0,3316881,106422,71,46,2487660,4643633,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_105472,Animación catálogo,68.0,9987479,261535,48,10,7490609,13982470,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_736074,Animación catálogo,110.0,5653266,171189,90,55,4239949,7914572,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_475215,Animación catálogo,110.0,16468243,224552,70,75,12351182,23055540,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_260513,Animación catálogo,40.0,2332479,274064,66,95,1749359,3265470,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_69295,Animación catálogo,110.0,17329560,68499,85,16,12997170,24261384,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1249728,Animación catálogo,98.0,8660939,203359,84,84,6495704,12125314,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_239287,Animación catálogo,68.0,4321426,134469,47,55,3241069,6049996,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_499537,Animación catálogo,110.0,6031190,150660,67,42,4523392,8443666,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_249891,Animación catálogo,68.0,4828866,175655,55,94,3621649,6760412,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_116865,Animación catálogo,40.0,4410288,117482,58,10,3307716,6174403,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_65774,Animación catálogo,98.0,6819464,84006,70,19,5114598,9547249,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71376,Animación catálogo,83.0,11622899,45968,53,71,8717174,16272058,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_403510,Animación catálogo,40.0,2140126,29841,61,75,1605094,2996176,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_573531,Animación catálogo,110.0,7795629,14377,85,49,5846721,10913880,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_254987,Animación catálogo,40.0,4688744,204842,42,26,3516558,6564241,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_227218,Animación catálogo,110.0,14340876,67654,42,95,10755657,20077226,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_83962,Animación catálogo,83.0,9058143,94867,93,83,6793607,12681400,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_726684,Animación catálogo,110.0,11989329,110837,61,30,8991996,16785060,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_82530,Animación catálogo,110.0,13517794,99288,56,71,10138345,18924911,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_455842,Animación catálogo,68.0,11122594,95421,93,30,8341945,15571631,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_208613,Animación catálogo,40.0,3017729,305074,85,29,2263296,4224820,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_949580,Animación catálogo,40.0,4072985,171458,61,24,3054738,5702179,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_246836,Animación catálogo,68.0,8704918,98594,42,11,6528688,12186885,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1117609,Animación catálogo,83.0,10504203,136138,90,19,7878152,14705884,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_65931,Animación catálogo,40.0,3201802,313285,93,20,2401351,4482522,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_72499,Animación catálogo,40.0,5619937,215563,79,84,4214952,7867911,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1355755,Animación catálogo,98.0,5390088,96888,72,26,4042566,7546123,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_66514,Animación catálogo,68.0,6775296,149519,76,82,5081472,9485414,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_274862,Animación catálogo,98.0,9772320,14817,62,52,7329240,13681248,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_66958,Animación catálogo,98.0,15686903,74946,64,67,11765177,21961664,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_81046,Animación catálogo,68.0,6632267,8453,84,95,4974200,9285173,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_123670,Animación catálogo,40.0,2952507,70657,93,18,2214380,4133509,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_45140,Animación catálogo,40.0,2964622,30952,89,62,2223466,4150470,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_96372,Animación catálogo,110.0,15575254,117456,74,11,11681440,21805355,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1167027,Animación catálogo,68.0,3986046,104526,59,66,2989534,5580464,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_1012404,Animación catálogo,68.0,7519666,211855,79,12,5639749,10527532,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_138992,Animación catálogo,40.0,4819443,110052,78,64,3614582,6747220,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_68071,Animación catálogo,40.0,2676537,219564,67,23,2007402,3747151,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_77459,Animación catálogo,110.0,11357727,29159,70,79,8518295,15900817,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_207840,Animación catálogo,110.0,5712832,11370,48,65,4284624,7997964,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_122583,Animación catálogo,110.0,17218861,274874,82,68,12914145,24106405,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_127380,Animación catálogo,83.0,10910648,38692,89,26,8182986,15274907,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_55011,Animación catálogo,98.0,13625693,43864,95,10,10219269,19075970,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_97819,Animación catálogo,98.0,9587468,33692,75,28,7190601,13422455,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_42142,Animación catálogo,68.0,7025076,141880,41,19,5268807,9835106,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_62177,Animación catálogo,68.0,5753139,304761,57,48,4314854,8054394,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_903939,Animación catálogo,98.0,7975261,80727,74,16,5981445,11165365,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_52264,Animación catálogo,40.0,2927665,279688,76,48,2195748,4098730,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_248817,Animación catálogo,68.0,9410783,178581,64,29,7058087,13175096,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_107116,Animación catálogo,40.0,5301094,92693,84,10,3975820,7421531,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_119847,Animación catálogo,40.0,2592421,269987,51,41,1944315,3629389,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_63712,Animación catálogo,110.0,7995714,214135,86,19,5996785,11193999,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_73833,Animación catálogo,40.0,3279766,260289,91,11,2459824,4591672,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_553833,Animación catálogo,68.0,7572847,65140,77,44,5679635,10601985,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_278803,Animación catálogo,98.0,11384607,45571,41,62,8538455,15938449,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_202284,Animación catálogo,68.0,7380123,299179,93,24,5535092,10332172,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_203045,Animación catálogo,110.0,11849713,313445,68,63,8887284,16589598,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_537061,Animación catálogo,110.0,10798546,177279,64,79,8098909,15117964,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_33965,Animación catálogo,40.0,3390848,285528,45,27,2543136,4747187,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_71000,Animación catálogo,83.0,8181206,51067,45,61,6135904,11453688,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_76047,Animación catálogo,98.0,9990370,126665,74,72,7492777,13986518,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_163772,Animación catálogo,110.0,18065182,67132,68,92,13548886,25291254,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_73275,Animación catálogo,83.0,6463707,23950,95,15,4847780,9049189,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_203124,Animación catálogo,110.0,10188001,167718,72,55,7641000,14263201,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_76413,Animación catálogo,110.0,6447680,263880,45,66,4835760,9026752,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_80040,Animación catálogo,110.0,8455691,302644,67,19,6341768,11837967,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_342917,Animación catálogo,68.0,7455931,196519,89,92,5591948,10438303,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_123597,Animación catálogo,110.0,8244739,172342,38,84,6183554,11542634,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_63087,Animación catálogo,40.0,2136864,112513,53,70,1602648,2991609,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_86762,Animación catálogo,98.0,8234144,117174,75,75,6175608,11527801,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_197848,Animación catálogo,68.0,4227755,120197,87,24,3170816,5918857,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_741074,Animación catálogo,110.0,10293753,18723,90,76,7720314,14411254,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_127633,Animación catálogo,40.0,2609796,119905,80,16,1957347,3653714,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_205258,Animación catálogo,68.0,9057385,234753,87,68,6793038,12680339,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_219543,Animación catálogo,68.0,6419925,269993,80,86,4814943,8987895,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_105313,Animación catálogo,40.0,3695980,8011,48,97,2771985,5174372,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_244617,Animación catálogo,98.0,6389267,39103,78,84,4791950,8944973,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_206068,Animación catálogo,98.0,15574927,14808,47,64,11681195,21804897,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_70823,Animación catálogo,68.0,5563298,83894,69,19,4172473,7788617,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_81145,Animación catálogo,110.0,6571931,214388,64,58,4928948,9200703,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_96371,Animación catálogo,110.0,8131034,308380,43,37,6098275,11383447,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_976573,Animación catálogo,98.0,13858666,53214,63,59,10393999,19402132,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_496891,Animación catálogo,98.0,12037755,231781,38,32,9028316,16852857,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_303451,Animación catálogo,110.0,9993446,13035,56,42,7495084,13990824,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_98823,Animación catálogo,83.0,6356368,167681,67,79,4767276,8898915,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_32118,Animación catálogo,40.0,3826659,172357,39,84,2869994,5357322,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_74916,Animación catálogo,83.0,6580942,12446,66,59,4935706,9213318,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_127544,Animación catálogo,40.0,6534189,172600,58,94,4900641,9147864,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_221313,Animación catálogo,68.0,8001833,217159,88,67,6001374,11202566,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_81348,Animación catálogo,40.0,3534799,213277,46,37,2651099,4948718,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_260514,Animación catálogo,98.0,8081614,304177,48,26,6061210,11314259,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+SER_259787,Animación catálogo,110.0,7564759,148086,61,14,5673569,10590662,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
+MOV_137548,Animación catálogo,40.0,6348865,267261,66,37,4761648,8888411,"Costo de adaptación/reedición HIPOTETICO, no coste histórico real"
