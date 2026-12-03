@@ -392,10 +392,16 @@ Para que los scores sean comparables entre escenarios. Si se normalizara sobre c
 Porque el presupuesto es un límite duro y el costo es incierto. Con el central, cualquier desviación normal rompe el presupuesto. El máximo compra una reserva de US$ 969.278.
 
 **15. ¿Por qué 10 animados y no 6 o 15?**
-El caso permite 6–10. Se eligió 10 porque la animación tiene mejor rating mediano en el catálogo y porque 10/5 mantiene mayoría de animación sin excluir acción real. El modelo verifica que sea factible con las cuotas.
+El brief fija 15 proyectos y US$ 4 M, pero **el rango 6–10 animados es una restricción editorial definida por el equipo** (no una regla del brief). Se fijó 6–10 para dar mayoría a la animación —respaldada por su mejor rating mediano en el catálogo— sin volver el portafolio monopólico en una sola técnica. Dentro de ese rango, el MILP eligió 10 animados y 5 de acción real como la combinación óptima factible.
 
 **16. ¿Por qué no 15 animados?**
-Porque el límite del caso es 10 y porque un portafolio monopólico en una técnica concentra riesgo creativo y de producción.
+Porque el equipo fijó un tope editorial de 10 animados para evitar concentrar riesgo creativo y de producción en una sola técnica, manteniendo 5 cortos de acción real para equilibrar el portafolio (formato × técnica × género).
+
+**16b. ¿No es la animación solo para público infantil?**
+No — y el brief lo advierte explícitamente. En el catálogo original hay 4.069 títulos animados: solo **14,9% (608)** tiene el género *Infantil (Kids)* y **28,0% (1.140)** tiene *Familia*. El **62,1% (2.527)** no pertenece ni a *Kids* ni a *Familia*; dominan *Comedia* (46,1%), *Sci-Fi y fantasía* (24,1%), *Acción y aventura* (23,8%) y *Drama* (17,0%). En nuestro portafolio de 15 cortos ocurre lo mismo: cubre 9 géneros (Documental, Ciencia ficción, Terror, Misterio, Drama, Comedia, Aventura, Fantasía y solo 2/15 Familia).
+
+**16c. ¿Quién es la audiencia objetivo y qué reglas de interpretación aplicaron?**
+La audiencia es **Dirección creativa / programación**, que debe aprobar el portafolio de 15 títulos y su canal de promoción. Aplicamos todas las reglas de la guía EFT: la base **no es el catálogo de Netflix**, los originales están muestreados a **1.000 títulos por año y tipo** (no se infiere producción mundial por año), **idioma original ≠ doblaje disponible**, **país de producción ≠ rodaje ni derechos territoriales**, **popularidad fuente ≠ visualizaciones reales** y los nulos financieros no equivalen a cero.
 
 **17. ¿Cómo usan el primer género?**
 La cuota de género usa el primer género listado. Es una limitación declarada: un título puede tener más de un género. Se eligió por simplicidad y reproducibilidad.
@@ -509,10 +515,10 @@ Permite explorar los 880 candidatos, construir un portafolio manual con validaci
 
 ---
 
-## 14. Comandos de reproducción
+## 14. Comandos de reproducción y verificación en vivo
 
 ```bash
-# Pipeline
+# Pipeline completo
 python -m src.data
 python -m src.portfolio
 python -m src.charts
@@ -523,6 +529,28 @@ python -m src.build_presentation
 
 # Dashboard
 streamlit run dashboard/app.py
+```
+
+### Reproducir una medida del tablero desde los CSV originales (defensa individual)
+
+Si el docente pide recalcular un KPI sin pasar por `src/portfolio.py`, puedes ejecutar este bloque en terminal o en la penúltima celda de `notebooks/01_analisis_G03.ipynb`:
+
+```python
+import pandas as pd
+cat = pd.read_csv("data/catalogo_audiovisual_2_0.csv", encoding="utf-8-sig")
+pro = pd.read_csv("data/proyectos_animacion_cortos.csv", encoding="utf-8-sig")
+can = pd.read_csv("data/canales_distribucion_escenario.csv", encoding="utf-8-sig")
+sel = pd.read_csv("data/processed/portafolio_base.csv", encoding="utf-8-sig")
+
+# 1. Rating mediano animación vs no animación (>=50 votos, solo originales)
+orig = cat[(cat["origen_registro"] == "archivo_original_no_verificado") & (cat["votos_numero_fuente"] >= 50) & (cat["voto_promedio_fuente"] > 0)]
+print(orig.groupby("es_animacion_fuente")["voto_promedio_fuente"].agg(["count", "median"]))
+
+# 2. Costo total máximo y alcance ajustado desde CSV originales
+s = pro[pro["contenido_id"].isin(sel["contenido_id"])]
+c = can.set_index("canal_simulado").loc["Plataforma propia"]
+print("Costo total máx.:", s["costo_max_SIM_usd"].sum() + c["inversion_promocion_usd_SIM"])
+print("Alcance ajustado:", s["audiencia_proyectada_12m_SIM"].sum() * c["multiplicador_audiencia_SIM"] * c["tasa_exito_base_SIM"])
 ```
 
 **Requisito del informe:** Microsoft Edge en `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe`.

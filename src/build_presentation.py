@@ -265,8 +265,8 @@ textbox(s, Inches(0.85), Inches(6.05), Inches(11.6), Inches(0.35),
         f"Audiencia base {num(ev['audiencia_base'])} · alcance ajustado por riesgo "
         f"{num(ev['alcance_ajustado_riesgo'])} · valor cultural {num(ev['valor_cultural_promedio'], 1)}",
         size=11, color=RGBColor(0xD7, 0xE0, 0xE8))
-textbox(s, Inches(0.85), Inches(6.75), Inches(11.6), Inches(0.3),
-        "Javier Cataldo · Martin Papic · Diciembre 2026 · Datos SIM del caso: no son observaciones históricas ni pronóstico de ingresos.",
+textbox(s, Inches(0.85), Inches(6.72), Inches(11.6), Inches(0.35),
+        "Audiencia: Dirección creativa y programación · Javier Cataldo y Martin Papic · Diciembre 2026 · Datos SIM: no son historia ni pronóstico.",
         size=8.5, color=RGBColor(0x94, 0xA3, 0xB8))
 add_notes(
     s,
@@ -285,19 +285,19 @@ kpi(s, Inches(3.65), Inches(1.55), Inches(2.9), Inches(1.0), "15", "títulos exa
 kpi(s, Inches(6.7), Inches(1.55), Inches(2.9), Inches(1.0), "12", "meses de horizonte", ORANGE)
 kpi(s, Inches(9.75), Inches(1.55), Inches(2.98), Inches(1.0), "6–10", "títulos animados", GOLD)
 textbox(s, Inches(0.6), Inches(2.85), Inches(5.9), Inches(0.4), "La decisión", size=17, bold=True, color=NAVY)
-bullets(s, Inches(0.6), Inches(3.25), Inches(5.9), Inches(2.5), [
-    ("Qué producir:", "15 cortos nuevos, no el top 15 de audiencia."),
-    ("Cómo diversificar:", "9 géneros, 11 países, 7 idiomas y 5 regiones."),
-    ("Cómo distribuir:", "plataforma propia con US$ 550.000 de promoción."),
-    ("Qué evitar:", "comprar un título de catálogo como ancla sin evidencia."),
-], size=13.5)
+bullets(s, Inches(0.6), Inches(3.25), Inches(5.9), Inches(2.6), [
+    ("Audiencia:", "Dirección creativa y programación (aprueba cartera y promoción)."),
+    ("Formato × técnica:", "15 cortos (≤40 min): 10 animados + 5 acción real."),
+    ("Género y diversidad:", "9 géneros (animación ≠ infantil), 11 países, 7 idiomas, 5 regiones."),
+    ("Canal:", "plataforma propia con US$ 550.000 de promoción."),
+], size=13)
 textbox(s, Inches(6.85), Inches(2.85), Inches(5.9), Inches(0.4), "Restricciones que aprietan", size=17, bold=True, color=NAVY)
 bullets(s, Inches(6.85), Inches(3.25), Inches(5.9), Inches(2.7), [
     ("Presupuesto duro:", "se costea con costo máximo, no con el central."),
     ("Cuotas:", "máx. 2 por género, 2 por país, 4 por idioma y 4 por región."),
-    ("Mezcla:", "6 a 10 animados; no se acepta un portafolio monopólico."),
+    ("Política editorial:", "6 a 10 animados (decisión del equipo; evita monopolio)."),
     ("Incertidumbre:", "presupuesto, pesos, cuotas, éxito y sobrecosto."),
-], size=13.5)
+], size=13)
 rect(s, Inches(0.6), Inches(6.15), Inches(12.15), Inches(0.62), RGBColor(0xED, 0xF7, 0xF5))
 textbox(s, Inches(0.8), Inches(6.25), Inches(11.8), Inches(0.42),
         "El problema no es “qué títulos gustan más”, sino “qué combinación cabe, diversifica y resiste el riesgo”.",
@@ -327,21 +327,22 @@ bullets(s, Inches(0.6), Inches(3.25), Inches(6.1), Inches(2.85), [
     ("Métricas SIM:", "audiencia, cultura, viabilidad y canales son escenarios."),
 ], size=12.5)
 textbox(s, Inches(6.95), Inches(2.85), Inches(5.8), Inches(0.4), "Decisión de limpieza", size=17, bold=True, color=NAVY)
-rect(s, Inches(6.95), Inches(3.3), Inches(5.8), Inches(2.25), RGBColor(0xFF, 0xF5, 0xEF), RGBColor(0xF0, 0xD4, 0xC8))
-textbox(s, Inches(7.15), Inches(3.45), Inches(5.4), Inches(1.95),
-        "No se imputan ceros y no se mezclan las dos líneas.\n\n"
-        "Si se sumaran los 880 como proyectos nuevos, dos o tres adaptaciones agotarían el presupuesto y "
-        "la comparación de costos sería inválida.",
-        size=12.5, color=DARK, spacing=1.1)
-textbox(s, Inches(6.95), Inches(5.7), Inches(5.8), Inches(0.65),
+rect(s, Inches(6.95), Inches(3.3), Inches(5.8), Inches(2.35), RGBColor(0xFF, 0xF5, 0xEF), RGBColor(0xF0, 0xD4, 0xC8))
+textbox(s, Inches(7.15), Inches(3.42), Inches(5.4), Inches(2.15),
+        "No se imputan ceros ni se mezclan las dos líneas.\n\n"
+        "Animación ≠ público infantil: 62,1% de la animación original no es Kids (14,9%) ni Familia (28,0%).\n\n"
+        "Reglas de alcance: no es catálogo de Netflix; 1.000 títulos/año y tipo; idioma ≠ doblaje; popularidad ≠ vistas.",
+        size=11.5, color=DARK, spacing=1.08)
+textbox(s, Inches(6.95), Inches(5.78), Inches(5.8), Inches(0.65),
         "El catálogo original se usa como contexto; los 400 títulos, solo como estrategia alternativa.",
         size=11.5, color=GRAY)
 add_notes(
     s,
     "Este es el hallazgo que más preguntas puede generar. El archivo G03 tiene 880 filas, pero no son 880 proyectos nuevos: "
     "son 480 cortos ficticios más 400 títulos que ya existen en el catálogo común. Si se mezclan, se rompe la comparación de costos. "
-    "Además, los años de los cortos son artificiales, hay muchísimos faltantes y las métricas de audiencia, cultura, viabilidad y canales son SIM. "
-    "Por eso se separan las dos líneas y los faltantes se tratan como sin dato, nunca como cero.",
+    "Además, el brief advierte no equiparar animación con público infantil: en el catálogo original, 62,1% de la animación no es Kids ni Familia. "
+    "También aplicamos las reglas de interpretación: no es el catálogo de Netflix, los originales están muestreados a 1.000 por año y tipo, "
+    "idioma original no implica doblaje y la popularidad de la fuente no equivale a visualizaciones reales.",
 )
 
 # ---------------------------------------------------------------------------
@@ -404,11 +405,11 @@ tabla(s, ["#", "Título", "País", "Género", "Técnica", "Costo máx."], rows,
 # panel derecho
 rect(s, Inches(9.18), Inches(2.72), Inches(3.57), Inches(4.02), LIGHT, BORDER)
 textbox(s, Inches(9.38), Inches(2.86), Inches(3.2), Inches(0.35), "Diversidad resultante", size=14, bold=True, color=NAVY)
-textbox(s, Inches(9.38), Inches(3.25), Inches(3.2), Inches(2.4),
-        f"9 géneros\n11 países\n7 idiomas\n5 regiones\n\n"
+textbox(s, Inches(9.38), Inches(3.22), Inches(3.2), Inches(2.45),
+        f"9 géneros (solo 2/15 Familia)\n11 países · 7 idiomas · 5 regiones\n\n"
         f"LATAM 4 · Asia-Pac. 4\nEuropa 4 · África 1\nNorteamérica 2\n\n"
-        f"{num(ev['minutos_totales'])} minutos en total",
-        size=12.5, color=DARK, spacing=1.12)
+        f"Formato corto: {num(ev['minutos_totales'])} min totales",
+        size=12, color=DARK, spacing=1.12)
 rect(s, Inches(9.38), Inches(5.75), Inches(3.15), Inches(0.8), RGBColor(0xFF, 0xF5, 0xEF))
 textbox(s, Inches(9.52), Inches(5.83), Inches(2.9), Inches(0.64),
         "No es el top 15 de audiencia: el MILP sustituye títulos para cumplir cuotas y presupuesto.",

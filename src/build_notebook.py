@@ -41,6 +41,7 @@ celdas.append(
 | | |
 |---|---|
 | **Caso** | G03 — Animación y cortometrajes |
+| **Audiencia objetivo** | Dirección creativa / programación |
 | **Pregunta de decisión** | ¿Cómo asignar US$ 4.000.000 entre 15 proyectos y un canal de promoción, maximizando audiencia y valor cultural sin sacrificar viabilidad ni diversidad? |
 | **Unidad de análisis** | Proyecto audiovisual (corto nuevo o título de catálogo) |
 | **Horizonte** | 12 meses |
@@ -143,7 +144,7 @@ La decisión tiene tres partes que no se pueden separar:
 |---|---:|---|
 | Presupuesto total | US$ 4.000.000 | Dato del caso. |
 | Títulos | 15 exactos | Dato del caso. |
-| Animación | 6 a 10 | El caso pide mayoría de animación, sin excluir acción real. |
+| Animación | 6 a 10 | Política editorial del equipo: mayoría de animación, sin excluir acción real. |
 | Máx. por género principal | 2 | Evita concentración narrativa. |
 | Máx. por país | 2 | Evita dependencia de un solo mercado. |
 | Máx. por idioma | 4 | Equilibra cobertura y costo de localización. |
@@ -300,6 +301,17 @@ celdas.append(
         r"""
 display(Image(filename=ch.grafico_catalogo_region(contexto)))
 display(Image(filename=ch.grafico_catalogo_pais(contexto)))
+display(Image(filename=ch.grafico_animacion_generos(contexto)))
+
+anim_ids = set(contexto["animacion"]["contenido_id"])
+gen_anim = datos["genero"][datos["genero"]["contenido_id"].isin(anim_ids)]
+kids_ids = set(gen_anim[gen_anim["genero"] == "Kids"]["contenido_id"])
+fam_ids = set(gen_anim[gen_anim["genero"] == "Family"]["contenido_id"])
+ni_kids_ni_fam = len(anim_ids - (kids_ids | fam_ids))
+print(f"Títulos animados originales: {len(anim_ids):,}")
+print(f"Con género Infantil (Kids):  {len(kids_ids):,} ({len(kids_ids)/len(anim_ids)*100:.1f}%)")
+print(f"Con género Familia (Family): {len(fam_ids):,} ({len(fam_ids)/len(anim_ids)*100:.1f}%)")
+print(f"Ni Kids ni Family:           {ni_kids_ni_fam:,} ({ni_kids_ni_fam/len(anim_ids)*100:.1f}%)")
 """
     )
 )
@@ -308,6 +320,8 @@ celdas.append(
     md(
         r"""
 **Lectura:** la animación tiene un rating mediano de **7,3** con ≥ 50 votos, frente a **6,6** de no animación; además, **69,6%** de los títulos animados confiables tiene rating ≥ 7, versus **33,3%** de los no animados. Pero el catálogo animado está concentrado: **Japón 46,0%**, **Estados Unidos 23,1%**, **China 6,6%**; América Latina solo **1,2%**.
+
+**Animación ≠ público infantil (advertencia del brief):** de 4.069 títulos animados originales, **62,1%** no corresponde a *Infantil* (14,9%) ni a *Familia* (28,0%); lideran *Comedia* (46,1%), *Sci-Fi y fantasía* (24,1%), *Acción y aventura* (23,8%) y *Drama* (17,0%). En cuanto a **formato × técnica × género**, elegir *cortometrajes* (≤40 min) cuesta ~40× menos que adaptar catálogo y permite combinar 10 animados + 5 acción real en 9 géneros diversos (solo 2/15 Familia).
 
 Eso justifica producir animación **nueva y diversa**, no comprar adaptaciones caras de un catálogo ya concentrado.
 """
@@ -884,6 +898,9 @@ celdas.append(
 | Limitación | Por qué importa | Cómo se mitiga |
 |---|---|---|
 | Métricas SIM | Audiencia, cultura, viabilidad y canales no son observaciones históricas. | Se declara en cada tabla y gráfico; no se presentan como *forecast* de ingresos. |
+| No es catálogo de Netflix | El nombre del archivo fuente no acredita disponibilidad en plataforma. | Se trata como muestra audiovisual curada (1.000 títulos por año y tipo). |
+| Popularidad ≠ visualizaciones | El índice de popularidad de la fuente no son espectadores reales. | No se utiliza como predictor de demanda ni ingresos. |
+| Idioma original ≠ doblaje | El código de idioma original no implica disponibilidad de doblaje o subtítulos. | Se declara explícitamente al analizar diversidad idiomática. |
 | Catálogo no probabilístico | Es una muestra de ~1.000 títulos por año/tipo, no la producción mundial. | Se usa para contexto, no para estimar participación de mercado absoluta. |
 | Costos de adaptación hipotéticos | Los 400 títulos de catálogo no tienen precio de licencia real. | Se separan como escenario alternativo; no se mezclan con cortos nuevos. |
 | País de producción ≠ derechos | Tener producción en un país no implica poder distribuir allí. | Se declara; la región es analítica, no legal. |
@@ -976,6 +993,38 @@ for nombre, ruta in rutas.items():
 print("\nGráficos exportados:")
 for nombre, ruta in rutas_graficos.items():
     print(f"- {nombre}: {ruta.relative_to(ROOT)}")
+"""
+    )
+)
+
+celdas.append(
+    code(
+        r"""
+# Reproducción directa desde los CSV originales (verificación para defensa individual)
+cat_raw = pd.read_csv(ROOT / "data" / "catalogo_audiovisual_2_0.csv", encoding="utf-8-sig")
+pro_raw = pd.read_csv(ROOT / "data" / "proyectos_animacion_cortos.csv", encoding="utf-8-sig")
+can_raw = pd.read_csv(ROOT / "data" / "canales_distribucion_escenario.csv", encoding="utf-8-sig")
+
+orig_conf = cat_raw[
+    (cat_raw["origen_registro"] == "archivo_original_no_verificado")
+    & (cat_raw["votos_numero_fuente"] >= 50)
+    & (cat_raw["voto_promedio_fuente"] > 0)
+]
+print("Rating mediano (>=50 votos) directo desde catalogo_audiovisual_2_0.csv:")
+print(orig_conf.groupby("es_animacion_fuente")["voto_promedio_fuente"].agg(["count", "median"]))
+
+ids_sel = set(res["seleccion_base"]["contenido_id"])
+sel_raw = pro_raw[pro_raw["contenido_id"].isin(ids_sel)]
+canal_raw = can_raw.set_index("canal_simulado").loc["Plataforma propia"]
+costo_total_check = sel_raw["costo_max_SIM_usd"].sum() + canal_raw["inversion_promocion_usd_SIM"]
+alcance_adj_check = (
+    sel_raw["audiencia_proyectada_12m_SIM"].sum()
+    * canal_raw["multiplicador_audiencia_SIM"]
+    * canal_raw["tasa_exito_base_SIM"]
+)
+print(f"\nVerificación directa portafolio desde CSV originales:")
+print(f"- Costo total máximo:          US$ {costo_total_check:,.0f}")
+print(f"- Alcance ajustado por riesgo: {alcance_adj_check:,.2f}")
 """
     )
 )

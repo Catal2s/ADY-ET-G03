@@ -1,6 +1,7 @@
 # G03 — Animación y cortometrajes
 ## Evaluación Final Transversal · ADY1104 Audiovisual 2.0
 
+**Audiencia objetivo:** Dirección creativa / programación.  
 **Decisión recomendada:** producir **15 cortos nuevos** —**10 animados y 5 de acción real**— y distribuirlos por **plataforma propia**.
 
 | Métrica | Resultado |
@@ -50,7 +51,7 @@ ADY-ET/
 ├── src/
 │   ├── data.py                   # carga, uniones, calidad y contexto
 │   ├── portfolio.py              # MILP, evaluación y escenarios
-│   ├── charts.py                 # 15 gráficos del informe
+│   ├── charts.py                 # 16 gráficos del informe y notebook
 │   ├── build_notebook.py         # genera el notebook
 │   ├── build_report.py           # genera HTML → PDF con Edge
 │   └── build_presentation.py     # genera el PPTX
@@ -152,7 +153,7 @@ python -m src.data
 # 2. Resolver el MILP, evaluar escenarios y exportar resultados
 python -m src.portfolio
 
-# 3. Generar los 15 gráficos
+# 3. Generar los 16 gráficos
 python -m src.charts
 
 # 4. Generar y ejecutar el notebook
@@ -212,8 +213,9 @@ streamlit run dashboard/app.py
 ## 8. Límites declarados
 
 - Audiencia, cultura, viabilidad, costos de adaptación y canales son **SIM**.
-- El catálogo no es una muestra probabilística de la producción mundial.
-- País de producción no equivale a derechos de distribución.
+- La base **no es el catálogo de Netflix**; los originales están muestreados a **1.000 títulos por año y tipo** (no representan la producción mundial absoluta).
+- **Animación ≠ público infantil**: en el catálogo original, 62,1% de la animación no es *Infantil* (14,9%) ni *Familia* (28,0%).
+- **Idioma original ≠ doblaje disponible**; **país de producción ≠ rodaje ni derechos de distribución**; **popularidad de la fuente ≠ visualizaciones reales**.
 - La cuota de género usa el **primer género listado**.
 - No se modelan estacionalidad, competencia, canibalización ni cola larga.
 - El horizonte es de 12 meses; no captura licencias posteriores.

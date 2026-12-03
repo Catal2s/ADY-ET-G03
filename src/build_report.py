@@ -44,6 +44,8 @@ def num(valor: float, decimales: int = 0) -> str:
 
 
 def money(valor: float) -> str:
+    if valor < 0:
+        return f"−US$ {num(abs(valor))}"
     return f"US$ {num(valor)}"
 
 
@@ -348,7 +350,7 @@ h3 {
   margin-bottom: 1.2mm;
 }
 .lead { font-size: 10.2pt; color: #334155; }
-.small { font-size: 7.9pt; color: #4b5563; }
+.small { font-size: 7.9pt; color: #4b5563; text-align: left; }
 .mono { font-family: Consolas, "Courier New", monospace; font-size: 8pt; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.2mm; }
@@ -503,6 +505,9 @@ h3 {
   font-size: 9.4pt;
   line-height: 1.38;
 }
+.cover-rec strong {
+  color: #ffffff;
+}
 .cover-rec span {
   display: block;
   font-size: 7.2pt;
@@ -541,6 +546,7 @@ portada = f"""
       <div class="cover-rule"></div>
       <div class="cover-meta">
         <strong>Equipo G03</strong> · Integrantes: Javier Cataldo y Martin Papic<br>
+        <strong>Audiencia objetivo:</strong> Dirección creativa / programación<br>
         Diciembre 2026 · Horizonte de evaluación: 12 meses · Presupuesto: US$ 4.000.000<br>
         Entregables: informe, dashboard Streamlit, notebook reproducible y presentación ejecutiva.
       </div>
@@ -620,10 +626,11 @@ problema = pagina(
 
     <div class="grid2">
       <div>
-        <h2>Problema de negocio</h2>
-        <p>Asignar <strong>US$ 4.000.000</strong> entre producción y promoción para un ciclo de <strong>15 títulos</strong>, maximizando audiencia y valor cultural sin sacrificar viabilidad ni diversidad, en un horizonte de <strong>12 meses</strong>.</p>
+        <h2>Problema y audiencia objetivo</h2>
+        <p><strong>Audiencia:</strong> Dirección creativa y programación, responsable de aprobar el portafolio, equilibrar formato/técnica/género y asignar promoción.</p>
+        <p><strong>Problema:</strong> asignar <strong>US$ 4.000.000</strong> entre producción y promoción para <strong>15 títulos</strong> en un horizonte de <strong>12 meses</strong>, maximizando audiencia y valor cultural sin sacrificar viabilidad ni diversidad.</p>
         <h3>Unidad de análisis</h3>
-        <p>Proyecto audiovisual individual, identificado por <span class="mono">contenido_id</span>. Los 400 títulos de catálogo se tratan como una estrategia distinta: no son proyectos nuevos, son adaptaciones/reediciones con costo hipotético.</p>
+        <p>Proyecto audiovisual individual (<span class="mono">contenido_id</span>). Los 400 títulos de catálogo se evalúan aparte: son adaptaciones/reediciones con costo hipotético.</p>
         <h3>Criterios de evaluación</h3>
         <ul>
           <li><strong>Costo:</strong> producción central, mínima y máxima; promoción; holgura.</li>
@@ -713,6 +720,7 @@ datos = pagina(
                 ["Costo de adaptación", "US$ 1.947.930 a US$ 18.126.996.", "Es hipotético; no se compara con taquilla."],
                 ["Ratings y votos", "5.040 ratings nulos; 4.560 títulos con 0 votos.", "Para contexto se exige ≥50 votos y rating > 0."],
                 ["Tablas puente", "Género 96,7%; país 93,0%; idioma 100%.", "Se usa nunique y se declara la cobertura."],
+                ["Reglas de alcance", "No es Netflix; 1.000/año y tipo; idioma ≠ doblaje.", "No se infiere producción mundial ni vistas."],
             ],
             "compacta",
         )}
@@ -744,12 +752,12 @@ contexto_pag = pagina(
 
     <div class="grid2">
       <div>
-        <p><strong>Lectura:</strong> la animación no rinde peor que la no animación en la fuente. Además, <strong>69,6%</strong> de los títulos animados confiables tiene rating ≥ 7, frente a <strong>33,3%</strong> de los no animados. Eso justifica producir animación nueva.</p>
-        <p><strong>Cuidado con la inferencia:</strong> rating alto no equivale a audiencia futura ni a rentabilidad. El rating de la fuente mide calidad percibida por usuarios de la fuente, no visualizaciones de una plataforma.</p>
+        <p><strong>Calidad y no inferencia:</strong> <strong>69,6%</strong> de la animación confiable tiene rating ≥ 7 (vs. <strong>33,3%</strong> en no animación). Pero rating y popularidad de la fuente miden percepción, <strong>no visualizaciones ni demanda</strong>.</p>
+        <p><strong>Animación ≠ público infantil:</strong> de 4.069 títulos animados originales, <strong>62,1%</strong> no pertenece a <em>Infantil</em> (14,9%) ni <em>Familia</em> (28,0%); lideran Comedia (46,1%), Sci-Fi/Fantasía (24,1%), Acción/Aventura (23,8%) y Drama (17,0%).</p>
       </div>
       <div>
-        <p><strong>Concentración:</strong> Japón concentra <strong>46,0%</strong> de la animación original, Estados Unidos <strong>23,1%</strong> y China <strong>6,6%</strong>. América Latina solo representa <strong>1,2%</strong>. Copiar esa estructura no diversifica el portafolio; producirlo nuevo sí.</p>
-        <p><strong>Conclusión:</strong> la animación es una buena apuesta de calidad, pero el portafolio debe corregir la concentración geográfica del catálogo, no reproducirla.</p>
+        <p><strong>Concentración geográfica:</strong> Japón (<strong>46,0%</strong>), Estados Unidos (<strong>23,1%</strong>) y China (<strong>6,6%</strong>) concentran el catálogo animado; América Latina es solo <strong>1,2%</strong>. Producir nuevo corrige ese sesgo.</p>
+        <p><strong>Formato × técnica × género:</strong> el <em>cortometraje</em> (≤40 min) cuesta ~40× menos que adaptar catálogo, permitiendo combinar <strong>10 animados + 5 acción real</strong> en <strong>9 géneros</strong> (solo 2/15 Familia).</p>
       </div>
     </div>
 
@@ -979,12 +987,10 @@ sensibilidades = pagina(
         <h2>Límites que se declaran</h2>
         <ul class="small">
           <li>Audiencia, cultura, viabilidad y canales son SIM: no son pronóstico de ingresos.</li>
-          <li>El catálogo no es probabilístico: no representa la producción mundial absoluta.</li>
-          <li>Los costos de adaptación son hipotéticos; no hay precio de licencia real.</li>
-          <li>País de producción no equivale a derechos de distribución.</li>
-          <li>La cuota de género usa el primer género listado.</li>
-          <li>No se modela estacionalidad, competencia ni canibalización.</li>
-          <li>El horizonte de 12 meses no captura cola larga ni licencias posteriores.</li>
+          <li>La base no es el catálogo de Netflix; los originales son 1.000/año y tipo (no producción mundial).</li>
+          <li>Popularidad de la fuente ≠ visualizaciones; idioma original ≠ doblaje disponible.</li>
+          <li>País de producción ≠ rodaje ni derechos territoriales; la cuota usa el primer género.</li>
+          <li>Los costos de adaptación son hipotéticos; no se modela estacionalidad, competencia ni cola larga (&gt;12m).</li>
         </ul>
       </div>
       <div>

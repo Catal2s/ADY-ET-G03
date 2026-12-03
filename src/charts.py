@@ -75,18 +75,48 @@ def _estilo(ax):
 
 
 def _titulo(fig, titulo: str, subtitulo: str | None = None):
-    # Se colocan por encima de los ejes para que constrained_layout no los pise.
-    fig.suptitle(titulo, x=0.01, y=1.07, ha="left", fontsize=14, fontweight="bold", color=AZUL)
-    if subtitulo:
-        fig.text(0.01, 1.01, subtitulo, ha="left", fontsize=10, color="#555555")
-
-
-def _fuente(fig, texto: str | None = None):
-    texto = texto or (
-        "Fuente: elaboración propia con datos del caso G03. "
-        "Audiencia, valor cultural y viabilidad son SIM (simulados)."
+    # Separación fija en pulgadas respecto al alto de la figura para evitar solapamientos.
+    h = fig.get_figheight()
+    y_sub = 1.02
+    y_tit = y_sub + (0.28 / h if subtitulo else 0.0)
+    fig.text(
+        0.01,
+        y_tit,
+        titulo,
+        ha="left",
+        va="bottom",
+        fontsize=13.5,
+        fontweight="bold",
+        color=AZUL,
+        parse_math=False,
     )
-    fig.text(0.01, -0.02, texto, ha="left", fontsize=8, color="#666666")
+    if subtitulo:
+        fig.text(
+            0.01,
+            y_sub,
+            subtitulo,
+            ha="left",
+            va="bottom",
+            fontsize=9.6,
+            color="#555555",
+            parse_math=False,
+        )
+
+
+def _fuente(fig, texto: str | None = None, original: bool = False):
+    if texto is None:
+        if original:
+            texto = (
+                "Fuente: elaboración propia con catálogo audiovisual 2.0 "
+                "(31.991 títulos originales; excluye los 480 cortos ficticios)."
+            )
+        else:
+            texto = (
+                "Fuente: elaboración propia con datos del caso G03. "
+                "Audiencia, valor cultural y viabilidad son SIM (simulados)."
+            )
+    y_pie = -0.18 / fig.get_figheight()
+    fig.text(0.01, y_pie, texto, ha="left", va="top", fontsize=8, color="#666666", parse_math=False)
 
 
 # ---------------------------------------------------------------------------
@@ -124,7 +154,7 @@ def grafico_catalogo_rating(contexto: dict) -> Path:
         "La animación no rinde peor: tiene mejor rating mediano",
         "Catálogo original (31.991 títulos). El rating 0 se excluye: no es una calificación. No mide demanda futura ni ingresos.",
     )
-    _fuente(fig)
+    _fuente(fig, original=True)
     return _guardar(fig, "01_catalogo_rating")
 
 
@@ -153,7 +183,7 @@ def grafico_catalogo_region(contexto: dict) -> Path:
         "La animación del catálogo está concentrada en Asia-Pacífico y Norteamérica",
         "4.069 títulos de animación originales; América Latina representa solo 1,2%.",
     )
-    _fuente(fig)
+    _fuente(fig, original=True)
     return _guardar(fig, "02_catalogo_region")
 
 
@@ -181,7 +211,7 @@ def grafico_catalogo_pais(contexto: dict) -> Path:
         "Japón y Estados Unidos concentran casi 70% de la animación del catálogo",
         "Top 10 países de producción principal. La muestra no representa la producción mundial absoluta.",
     )
-    _fuente(fig)
+    _fuente(fig, original=True)
     return _guardar(fig, "03_catalogo_pais")
 
 
@@ -189,14 +219,14 @@ def grafico_costo_tipo(candidatos: pd.DataFrame) -> Path:
     cortos = candidatos[candidatos["es_corto"]]["costo_central"].dropna()
     anclas = candidatos[candidatos["es_ancla"]]["costo_central"].dropna()
 
-    fig, ax = plt.subplots(figsize=(8.6, 4.6), constrained_layout=True)
+    fig, ax = plt.subplots(figsize=(8.8, 4.7), constrained_layout=True)
     datos = [cortos, anclas]
     etiquetas = ["Corto nuevo\n(480)", "Título de catálogo\n(400)"]
     bp = ax.boxplot(
         datos,
         tick_labels=etiquetas,
         patch_artist=True,
-        widths=0.5,
+        widths=0.42,
         medianprops=dict(color=AZUL, linewidth=2),
         flierprops=dict(marker="o", markersize=3, markerfacecolor=GRIS, markeredgecolor="none", alpha=0.5),
     )
@@ -204,25 +234,30 @@ def grafico_costo_tipo(candidatos: pd.DataFrame) -> Path:
         parche.set_facecolor(color)
         parche.set_alpha(0.85)
     ax.set_yscale("log")
+    ax.set_ylim(cortos.min() * 0.6, anclas.max() * 2.2)
     ax.yaxis.set_major_formatter(mtick.FuncFormatter(_moneda_m))
     ax.set_ylabel("Costo central simulado (escala log)")
-    ax.text(
-        1,
-        cortos.median() * 0.45,
+    ax.annotate(
         f"Mediana\nUS${cortos.median()/1000:,.0f}k",
-        ha="center",
+        xy=(1.22, cortos.median()),
+        xytext=(1.34, cortos.median()),
+        ha="left",
+        va="center",
         fontsize=9,
         color=AZUL,
         fontweight="bold",
+        arrowprops=dict(arrowstyle="-", color=AZUL, lw=1.0),
     )
-    ax.text(
-        2,
-        anclas.median() * 1.6,
-        f"Mediana\nUS${anclas.median()/1_000_000:,.1f}M",
-        ha="center",
+    ax.annotate(
+        f"Mediana\nUS${anclas.median()/1_000_000:,.2f}M",
+        xy=(1.78, anclas.median()),
+        xytext=(1.66, anclas.median()),
+        ha="right",
+        va="center",
         fontsize=9,
         color=ROJO,
         fontweight="bold",
+        arrowprops=dict(arrowstyle="-", color=ROJO, lw=1.0),
     )
     _estilo(ax)
     _titulo(
@@ -239,7 +274,7 @@ def grafico_costo_tipo(candidatos: pd.DataFrame) -> Path:
 # ---------------------------------------------------------------------------
 def grafico_dispersion(candidatos: pd.DataFrame, seleccion: pd.DataFrame) -> Path:
     base = candidatos[candidatos["es_corto"]].copy()
-    fig, ax = plt.subplots(figsize=(10.2, 5.2), constrained_layout=True)
+    fig, ax = plt.subplots(figsize=(10.4, 5.4), constrained_layout=True)
 
     for tecnica, color in PALETA_TECNICA.items():
         sub = base[base["tecnica"] == tecnica]
@@ -264,22 +299,39 @@ def grafico_dispersion(candidatos: pd.DataFrame, seleccion: pd.DataFrame) -> Pat
         label="Portafolio seleccionado (15)",
         zorder=5,
     )
-    for _, fila in seleccion.nlargest(5, "audiencia").iterrows():
+    # Etiquetar los 5 títulos de mayor audiencia ordenados de izq. a der. sin solapamiento
+    top5 = seleccion.nlargest(5, "audiencia").sort_values("costo_central")
+    offsets = [
+        (-8, 18, "right"),
+        (-10, -24, "right"),
+        (0, 22, "center"),
+        (10, -26, "left"),
+        (8, 16, "left"),
+    ]
+    for (_, fila), (dx, dy, ha) in zip(top5.iterrows(), offsets):
         ax.annotate(
-            fila["titulo"].split(" - ")[0][:28],
+            fila["titulo"].split(" - ")[0][:26],
             (fila["costo_central"], fila["audiencia"]),
-            xytext=(5, 5),
+            xytext=(dx, dy),
             textcoords="offset points",
-            fontsize=7,
+            ha=ha,
+            va="center",
+            fontsize=7.6,
             color=AZUL,
+            bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#d7e0e8", alpha=0.92),
+            arrowprops=dict(arrowstyle="-", color="#6c8ea4", lw=0.8),
         )
 
     ax.set_xscale("log")
-    ax.xaxis.set_major_formatter(mtick.FuncFormatter(_moneda_m))
-    ax.yaxis.set_major_formatter(mtick.FuncFormatter(_millones))
+    ticks_x = [20_000, 50_000, 100_000, 200_000, 400_000]
+    ax.set_xticks(ticks_x)
+    ax.set_xticklabels([f"US${t//1000}k" for t in ticks_x])
+    ax.xaxis.set_minor_formatter(mtick.NullFormatter())
+    ax.set_ylim(0, 365_000)
+    ax.yaxis.set_major_formatter(mtick.FuncFormatter(_miles))
     ax.set_xlabel("Costo central simulado (escala log)")
     ax.set_ylabel("Audiencia proyectada a 12 meses")
-    ax.legend(loc="lower right", fontsize=8, frameon=False)
+    ax.legend(loc="lower right", fontsize=8, frameon=True, facecolor="white", edgecolor="#e3e9ef")
     _estilo(ax)
     _titulo(
         fig,
@@ -299,27 +351,48 @@ def grafico_presupuesto(evaluacion: dict, presupuesto_total: float = pf.PRESUPUE
 
     fig, ax = plt.subplots(figsize=(9.2, 4.9), constrained_layout=True)
     x = [0, 1, 2]
-    ax.bar(x[0], central, color=AZUL, width=0.55, label="Costo central")
-    ax.bar(x[1], central, color=AZUL, width=0.55)
-    ax.bar(x[1], contingencia, bottom=central, color=ORO, width=0.55, label="Reserva (central → máximo)")
-    ax.bar(x[2], central, color=AZUL, width=0.55)
-    ax.bar(x[2], contingencia, bottom=central, color=ORO, width=0.55)
-    ax.bar(x[2], promo, bottom=maximo, color=NARANJA, width=0.55, label="Promoción")
+    ax.bar(x[0], central, color=AZUL, width=0.52, label="Costo central")
+    ax.bar(x[1], central, color=AZUL, width=0.52)
+    ax.bar(x[1], contingencia, bottom=central, color=ORO, width=0.52, label="Reserva (central → máximo)")
+    ax.bar(x[2], central, color=AZUL, width=0.52)
+    ax.bar(x[2], contingencia, bottom=central, color=ORO, width=0.52)
+    ax.bar(x[2], promo, bottom=maximo, color=NARANJA, width=0.52, label="Promoción")
 
     ax.axhline(presupuesto_total, color=ROJO, linestyle="--", linewidth=1.4)
-    ax.text(2.35, presupuesto_total + 60_000, "Presupuesto US$4,00M", color=ROJO, fontsize=9, ha="right")
+    ax.text(
+        0.65,
+        presupuesto_total + 70_000,
+        "Presupuesto límite: US$4,00M",
+        color=ROJO,
+        fontsize=9,
+        fontweight="bold",
+        ha="center",
+        va="bottom",
+        parse_math=False,
+    )
 
     etiquetas = [
         f"Central\nUS${central/1e6:.2f}M",
         f"Máximo\nUS${maximo/1e6:.2f}M",
         f"Máximo + promo\nUS${total/1e6:.2f}M",
     ]
-    for xi, etiqueta, valor in zip(x, etiquetas, [central, maximo, total]):
-        ax.text(xi, valor + 80_000, etiqueta, ha="center", va="bottom", fontsize=9, color=AZUL, fontweight="bold")
+    offsets_y = [80_000, 80_000, 110_000]
+    for xi, etiqueta, valor, dy in zip(x, etiquetas, [central, maximo, total], offsets_y):
+        ax.text(
+            xi,
+            valor + dy,
+            etiqueta,
+            ha="center",
+            va="bottom",
+            fontsize=9,
+            color=AZUL,
+            fontweight="bold",
+            parse_math=False,
+        )
 
     ax.set_xticks(x)
     ax.set_xticklabels(["Producción\ncentral", "Producción\nmáxima", "Máximo +\npromoción"])
-    ax.set_ylim(0, 4.65e6)
+    ax.set_ylim(0, 4.75e6)
     ax.yaxis.set_major_formatter(mtick.FuncFormatter(_moneda_m))
     ax.set_ylabel("US$ millones")
     ax.legend(loc="upper left", fontsize=8, frameon=False)
@@ -327,13 +400,15 @@ def grafico_presupuesto(evaluacion: dict, presupuesto_total: float = pf.PRESUPUE
     _titulo(
         fig,
         "Incluso con costos máximos, el portafolio cabe en US$4M",
-        f"Holgura de US${presupuesto_total - total:,.0f}. La reserva entre costo central y máximo es US${contingencia:,.0f}.",
+        f"Holgura de US$ {presupuesto_total - total:,.0f}. La reserva entre costo central y máximo es US$ {contingencia:,.0f}.".replace(",", "."),
     )
     _fuente(fig)
     return _guardar(fig, "06_presupuesto")
 
 
 def grafico_portafolio_audiencia(seleccion: pd.DataFrame) -> Path:
+    from matplotlib.patches import Patch
+
     tabla = seleccion.sort_values("audiencia", ascending=True).copy()
     colores = [PALETA_TECNICA.get(t, GRIS) for t in tabla["tecnica"]]
 
@@ -349,12 +424,19 @@ def grafico_portafolio_audiencia(seleccion: pd.DataFrame) -> Path:
             color="#333333",
         )
     ax.set_xlim(0, tabla["audiencia"].max() * 1.18)
-    ax.xaxis.set_major_formatter(mtick.FuncFormatter(_millones))
+    ax.xaxis.set_major_formatter(mtick.FuncFormatter(_miles))
     ax.set_xlabel("Audiencia proyectada a 12 meses")
+    n_anim = int((tabla["tecnica"] == "Animación").sum())
+    n_real = len(tabla) - n_anim
+    leyenda = [
+        Patch(facecolor=TEAL, label=f"Animación ({n_anim})"),
+        Patch(facecolor=ORO, label=f"Acción real ({n_real})"),
+    ]
+    ax.legend(handles=leyenda, loc="lower right", fontsize=8.5, frameon=True, facecolor="white", edgecolor="#e3e9ef")
     _estilo(ax)
     _titulo(
         fig,
-        "Los 15 títulos seleccionados: 10 animados y 5 de acción real",
+        f"Los 15 títulos seleccionados: {n_anim} animados y {n_real} de acción real",
         "Ordenados por audiencia simulada. La selección no es el top 15 de audiencia: cumple cuotas de diversidad y presupuesto.",
     )
     _fuente(fig)
@@ -503,10 +585,10 @@ def grafico_ancla(comparacion: pd.DataFrame) -> Path:
         ax.text(xi, valor + 1.5, f"{valor:.1f}", ha="center", fontsize=9)
     ax.set_xticks(x)
     ax.set_xticklabels(categorias)
-    ax.set_ylim(0, 105)
+    ax.set_ylim(0, 114)
     ax.set_ylabel("Índice promedio (0-100)")
     ax.set_title("Calidad y viabilidad", loc="left", fontsize=11, color=AZUL)
-    ax.legend(fontsize=8, frameon=False, loc="lower right")
+    ax.legend(fontsize=8.5, frameon=False, loc="upper right", ncol=2)
     _estilo(ax)
 
     _titulo(
@@ -587,21 +669,32 @@ def grafico_sensibilidad_pesos(tabla: pd.DataFrame) -> Path:
 
 
 def grafico_sobrecosto(tabla: pd.DataFrame, presupuesto_total: float = pf.PRESUPUESTO_TOTAL) -> Path:
-    fig, ax = plt.subplots(figsize=(9.2, 4.5), constrained_layout=True)
+    fig, ax = plt.subplots(figsize=(9.2, 4.6), constrained_layout=True)
     colores = [TEAL if dentro else ROJO for dentro in tabla["dentro_presupuesto"]]
-    barras = ax.bar(tabla["sobrecosto_pct"].astype(str) + "%", tabla["costo_total_ajustado"], color=colores, width=0.6)
+    etiquetas_x = tabla["sobrecosto_pct"].map(lambda v: f"{v:.1f}%")
+    barras = ax.bar(etiquetas_x, tabla["costo_total_ajustado"], color=colores, width=0.6)
     ax.axhline(presupuesto_total, color=ROJO, linestyle="--", linewidth=1.3)
-    ax.text(len(tabla) - 0.5, presupuesto_total + 60_000, "Presupuesto US$4,00M", ha="right", fontsize=9, color=ROJO)
+    ax.text(
+        0.0,
+        presupuesto_total + 160_000,
+        "Presupuesto límite: US$4,00M",
+        ha="left",
+        va="bottom",
+        fontsize=9,
+        fontweight="bold",
+        color=ROJO,
+        parse_math=False,
+    )
     for barra, (_, fila) in zip(barras, tabla.iterrows()):
         ax.text(
             barra.get_x() + barra.get_width() / 2,
-            barra.get_height() + 40_000,
+            barra.get_height() + 45_000,
             f"{fila['costo_total_ajustado']/1e6:.2f}M",
             ha="center",
             fontsize=8,
             color="#333333",
         )
-    ax.set_ylim(0, 4.8e6)
+    ax.set_ylim(0, 4.95e6)
     ax.yaxis.set_major_formatter(mtick.FuncFormatter(_moneda_m))
     ax.set_ylabel("Costo total con promoción")
     ax.set_xlabel("Sobrecosto sobre el costo máximo simulado")
@@ -609,7 +702,7 @@ def grafico_sobrecosto(tabla: pd.DataFrame, presupuesto_total: float = pf.PRESUP
     _titulo(
         fig,
         "La holgura es de solo 1,5%: un sobrecosto de 2% rompe el presupuesto",
-        "El costo máximo ya es pesimista, pero no es un techo físico. La reserva es US$57.512.",
+        "El costo máximo ya es pesimista, pero no es un techo físico. La reserva es US$ 57.512.",
     )
     _fuente(fig)
     return _guardar(fig, "14_sobrecosto")
@@ -639,8 +732,45 @@ def grafico_calidad(catalogo: pd.DataFrame) -> Path:
         "Los faltantes se tratan como 'sin dato', no como cero",
         "Rellenar presupuesto o recaudación con 0 habría creado falsos ceros y sesgado cualquier cálculo financiero.",
     )
-    _fuente(fig)
+    _fuente(fig, texto="Fuente: elaboración propia con catálogo audiovisual 2.0 (32.471 filas). Los nulos no se imputan como cero.")
     return _guardar(fig, "15_calidad")
+
+
+def grafico_animacion_generos(contexto: dict) -> Path:
+    """Demuestra que animación no equivale a público infantil (advertencia del brief)."""
+    total_anim = len(contexto["animacion"])
+    tabla = contexto["generos"].copy()
+    tabla = tabla[tabla["genero"] != "Animation"].head(10).copy()
+    tabla["pct_titulos"] = tabla["titulos"] / total_anim * 100
+    tabla = tabla.sort_values("pct_titulos", ascending=True)
+
+    colores = [
+        NARANJA if g in ("Kids", "Family") else TEAL
+        for g in tabla["genero"]
+    ]
+
+    fig, ax = plt.subplots(figsize=(9.6, 4.7), constrained_layout=True)
+    barras = ax.barh(tabla["genero_es"], tabla["pct_titulos"], color=colores, height=0.62)
+    for barra, (_, fila) in zip(barras, tabla.iterrows()):
+        ax.text(
+            barra.get_width() + 0.8,
+            barra.get_y() + barra.get_height() / 2,
+            f"{fila['pct_titulos']:.1f}%  ({int(fila['titulos']):,})",
+            va="center",
+            fontsize=8.8,
+            color="#333333",
+        )
+    ax.set_xlim(0, max(tabla["pct_titulos"].max() * 1.24, 56))
+    ax.set_xlabel("Porcentaje de títulos de animación originales con ese género (%)")
+    ax.xaxis.set_major_formatter(mtick.PercentFormatter())
+    _estilo(ax)
+    _titulo(
+        fig,
+        "Animación no equivale a público infantil: 62,1% no es Infantil ni Familia",
+        f"Co-ocurrencia de géneros en {total_anim:,} títulos animados originales (un título puede tener más de un género).".replace(",", "."),
+    )
+    _fuente(fig, original=True)
+    return _guardar(fig, "16_animacion_generos")
 
 
 # ---------------------------------------------------------------------------
@@ -668,6 +798,7 @@ def generar_todos(resultados: dict, contexto: dict) -> dict[str, Path]:
         "sensibilidad_pesos": grafico_sensibilidad_pesos(resultados["sensibilidad_pesos"]),
         "sobrecosto": grafico_sobrecosto(resultados["sensibilidad_sobrecosto"]),
         "calidad": grafico_calidad(catalogo),
+        "animacion_generos": grafico_animacion_generos(contexto),
     }
     return rutas
 

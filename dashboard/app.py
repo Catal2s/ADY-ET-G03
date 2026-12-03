@@ -137,12 +137,15 @@ def tabla_portafolio_visible(df: pd.DataFrame) -> pd.DataFrame:
     return salida
 
 
-def metricas_columnas(ev: dict):
+def metricas_columnas(ev: dict, presupuesto_total: float = pf.PRESUPUESTO_TOTAL):
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Títulos", f"{ev['n_titulos']}")
     c2.metric("Animación / acción real", f"{ev['n_animacion']} / {ev['n_accion_real']}")
     c3.metric("Costo total máximo", money(ev["costo_total_max"]))
-    c4.metric("Holgura vs. US$ 4M", money(pf.PRESUPUESTO_TOTAL - ev["costo_total_max"]))
+    c4.metric(
+        f"Holgura vs. US$ {presupuesto_total / 1_000_000:.1f}M",
+        money(presupuesto_total - ev["costo_total_max"]),
+    )
 
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Audiencia base", num(ev["audiencia_base"]))
@@ -205,23 +208,6 @@ def fig_portafolio_audiencia(sel: pd.DataFrame) -> go.Figure:
 
 
 def fig_diversidad(sel: pd.DataFrame) -> go.Figure:
-    frames = []
-    for col, etiqueta in [("region", "Región"), ("genero", "Género"), ("pais", "País")]:
-        t = sel[col].value_counts().reset_index()
-        t.columns = [etiqueta, "Títulos"]
-        t["Dimensión"] = etiqueta
-        frames.append(t)
-    datos = pd.concat(frames, ignore_index=True)
-    fig = px.bar(
-        datos,
-        x="Títulos",
-        y=datos["Región"] if "Región" in datos else "Género",
-        facet_col="Dimensión",
-        color="Dimensión",
-        orientation="h",
-        color_discrete_sequence=[AZUL, TEAL, ORO],
-    )
-    # px.bar con facet y columnas distintas es frágil; se construye manualmente.
     fig = go.Figure()
     for i, (col, etiqueta, color) in enumerate([("region", "Región", AZUL), ("genero", "Género", TEAL), ("pais", "País", ORO)]):
         t = sel[col].value_counts().sort_values()
@@ -238,11 +224,11 @@ def fig_diversidad(sel: pd.DataFrame) -> go.Figure:
         )
     fig.update_layout(
         grid=dict(rows=1, columns=3, pattern="independent"),
-        xaxis=dict(domain=[0, 0.30], title="Región"),
+        xaxis=dict(domain=[0.0, 0.26], title="Región", dtick=1),
         yaxis=dict(domain=[0, 1]),
-        xaxis2=dict(domain=[0.35, 0.65], title="Género"),
+        xaxis2=dict(domain=[0.39, 0.63], title="Género", dtick=1),
         yaxis2=dict(domain=[0, 1], anchor="x2"),
-        xaxis3=dict(domain=[0.70, 1.0], title="País"),
+        xaxis3=dict(domain=[0.76, 1.0], title="País", dtick=1),
         yaxis3=dict(domain=[0, 1], anchor="x3"),
         showlegend=False,
     )
@@ -349,6 +335,31 @@ def fig_catalogo_region(contexto: dict) -> go.Figure:
     return layout(fig, "La animación del catálogo está concentrada", 380)
 
 
+def fig_animacion_generos(contexto: dict) -> go.Figure:
+    total_anim = len(contexto["animacion"])
+    t = contexto["generos"].copy()
+    t = t[t["genero"] != "Animation"].head(10).copy()
+    t["pct_titulos"] = t["titulos"] / total_anim * 100
+    t = t.sort_values("pct_titulos", ascending=True)
+    colores = [NARANJA if g in ("Kids", "Family") else TEAL for g in t["genero"]]
+    fig = go.Figure(
+        go.Bar(
+            x=t["pct_titulos"],
+            y=t["genero_es"],
+            orientation="h",
+            marker_color=colores,
+            text=t.apply(lambda r: f"{r['pct_titulos']:.1f}% ({int(r['titulos']):,})", axis=1),
+            textposition="outside",
+        )
+    )
+    fig.update_layout(
+        xaxis_title="% de títulos animados originales con ese género",
+        xaxis_range=[0, max(t["pct_titulos"]) * 1.25],
+        showlegend=False,
+    )
+    return layout(fig, "Animación ≠ público infantil (62,1% no es Infantil ni Familia)", 380)
+
+
 def fig_costo_tipo(candidatos: pd.DataFrame) -> go.Figure:
     t = candidatos[["tipo_candidato", "costo_central"]].copy()
     fig = px.box(
@@ -388,6 +399,8 @@ with st.sidebar:
     st.title("🎬 G03")
     st.caption("Animación y cortometrajes · EFT Data Visualization")
     st.markdown("---")
+    st.markdown("**Audiencia objetivo**")
+    st.markdown("Dirección creativa / programación")
     st.markdown("**Decisión**")
     st.markdown("15 proyectos · US$ 4.000.000 · 12 meses")
     st.markdown("**Recomendación**")
@@ -472,19 +485,26 @@ with tabs[1]:
     with c2:
         st.plotly_chart(fig_catalogo_region(contexto), width="stretch", key="ctx_region")
 
+    st.plotly_chart(fig_animacion_generos(contexto), width="stretch", key="ctx_generos_anim")
+    st.caption(
+        "Advertencia metodológica del brief: animación no equivale a público infantil. "
+        "De 4.069 títulos animados originales, solo 14,9% incluye Infantil (Kids) y 28,0% Familia; "
+        "el 62,1% restante corresponde a géneros como Comedia, Sci-Fi/Fantasía, Acción/Aventura y Drama."
+    )
+
     c1, c2 = st.columns([1.1, 1])
     with c1:
         st.plotly_chart(fig_costo_tipo(candidatos), width="stretch", key="ctx_costo")
     with c2:
-        st.markdown("### Los datos que no se deben mezclar")
+        st.markdown("### Reglas de interpretación y datos que no se mezclan")
         st.markdown(
             """
             - **880 proyectos** = 480 cortos ficticios + 400 títulos del catálogo.
-            - Los 400 títulos ya existen: su costo es de **adaptación/reedición hipotética**.
-            - Los años de los cortos son artificiales: **30 por año, 2010–2025**.
+            - **No es el catálogo de Netflix**; los originales son una muestra de **1.000 títulos/año y tipo**.
+            - **Años artificiales** en los cortos: 30 por año entre 2010 y 2025.
             - **Faltante no es cero**: presupuesto y recaudación nulos no son US$ 0.
-            - **Rating no es demanda**: es calidad percibida de la fuente.
-            - **País de producción no es derecho de distribución**.
+            - **Rating y popularidad ≠ visualizaciones** ni demanda real.
+            - **Idioma original ≠ doblaje**; **país de producción ≠ derechos ni rodaje**.
             """
         )
         st.metric("Mediana corto nuevo", money(candidatos[candidatos["es_corto"]]["costo_central"].median()))
@@ -698,7 +718,7 @@ with tabs[3]:
             sel_c = resultado["seleccion"]
             ev_c = pf.evaluar_portafolio(sel_c, canal=custom["canal"])
             st.markdown("### Resultado del escenario")
-            metricas_columnas(ev_c)
+            metricas_columnas(ev_c, presupuesto_total=custom["presupuesto_total"])
 
             c1, c2, c3 = st.columns(3)
             c1.metric("Costo total", money(ev_c["costo_total_max"]), delta=money(ev_c["costo_total_max"] - ev["costo_total_max"]))
@@ -871,9 +891,12 @@ with tabs[5]:
     limites = pd.DataFrame(
         [
             ("Métricas SIM", "No son pronóstico de ingresos", "Se declaran en tablas y gráficos."),
-            ("Catálogo no probabilístico", "No representa producción mundial absoluta", "Se usa para contexto, no para market share."),
+            ("No es catálogo de Netflix", "Muestra de 1.000 títulos/año y tipo; no representa producción mundial", "Se usa para contexto, no para market share."),
+            ("Popularidad ≠ visualizaciones", "El índice de fuente no mide audiencia real de plataforma", "No se usa como demanda futura."),
+            ("Idioma ≠ doblaje", "Idioma original no implica disponibilidad de doblaje", "Se declara en análisis de diversidad."),
+            ("Animación ≠ infantil", "62,1% de la animación original no es Infantil ni Familia", "Portafolio cubre 9 géneros (solo 2/15 Familia)."),
             ("Costos de adaptación hipotéticos", "No hay precio de licencia real", "Se separan como escenario alternativo."),
-            ("País ≠ derechos", "Producir en un país no habilita distribuirlo", "Región analítica, no legal."),
+            ("País ≠ derechos ni rodaje", "Producir en un país no habilita distribuirlo", "Región analítica, no legal."),
             ("Género principal", "Un título puede tener varios géneros", "La cuota usa el primero; se declara."),
             ("Sin estacionalidad", "No modela competencia ni calendario", "Revisar calendario antes de ejecutar."),
             ("Costo máximo no es techo", "Un sobrecosto de 2% rompe el presupuesto", "Reserva de 1,5% + monitoreo."),
